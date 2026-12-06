@@ -1,0 +1,7063 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "Short Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1-short-sword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_small_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "3",
+      "name": "Broadsword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/3-broadsword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_broad_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "738",
+      "name": "Sword of Solidarity",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/738-sword-of-solidarity",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_long_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "1510",
+      "name": "Butcher's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1510-butchers-sword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_orcish_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "743",
+      "name": "Sword of Sentinel",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/743-sword-of-sentinel",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_broad_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "975",
+      "name": "Blood Saber",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/975-blood-saber",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_broad_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "66",
+      "name": "Gladius",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/66-gladius",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_gladius_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "67",
+      "name": "Orcish Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/67-orcish-sword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_orcish_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "122",
+      "name": "Handmade Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/122-handmade-sword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_handmade_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2",
+      "name": "Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2-long-sword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_long_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "120",
+      "name": "Sword of Reflection",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/120-sword-of-reflection",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_watershadow_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "121",
+      "name": "Sword of Watershadow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/121-sword-of-watershadow",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_watershadow_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "68",
+      "name": "Falchion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/68-falchion",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_falchion_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "4",
+      "name": "Club",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4-club",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_club_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "152",
+      "name": "Heavy Chisel",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/152-heavy-chisel",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_chisel_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "5",
+      "name": "Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5-mace",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_mace_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "153",
+      "name": "Sigil",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/153-sigil",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_sickle_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "1511",
+      "name": "Silversmith Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1511-silversmith-hammer",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_iron_hammer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "154",
+      "name": "Dwarven Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/154-dwarven-mace",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_dwarven_mace_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2501",
+      "name": "Bone Club",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2501-bone-club",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_club_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "87",
+      "name": "Iron Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/87-iron-hammer",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_iron_hammer_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "155",
+      "name": "Flanged Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/155-flanged-mace",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_buzdygan_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "13",
+      "name": "Short Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/13-short-bow",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_short_bow_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "14",
+      "name": "Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/14-bow",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_bow_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "271",
+      "name": "Hunting Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/271-hunting-bow",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_hunting_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "272",
+      "name": "Forest Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/272-forest-bow",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_short_bow_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "273",
+      "name": "Composite Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/273-composite-bow",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_composition_bow_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "11",
+      "name": "Bone Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/11-bone-dagger",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_bone_dagger_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "12",
+      "name": "Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/12-knife",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_knife_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "215",
+      "name": "Doom Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/215-doom-dagger",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_doomed_dagger_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "989",
+      "name": "Eldritch Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/989-eldritch-dagger",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_knife_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "216",
+      "name": "Dirk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/216-dirk",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_dirk_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "946",
+      "name": "Skeleton Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/946-skeleton-dagger",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_dagger_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "217",
+      "name": "Shining Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/217-shining-knife",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_shining_knife_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "218",
+      "name": "Throwing Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/218-throwing-knife",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_throw_knife_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "219",
+      "name": "Sword Breaker",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/219-sword-breaker",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_sword_breaker_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "981",
+      "name": "Red Sunset Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/981-red-sunset-sword",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_brandish_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "1333",
+      "name": "Brandish",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1333-brandish",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_brandish_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "5284",
+      "name": "Zweihander",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5284-zweihander",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_zweihander_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "15",
+      "name": "Short Spear",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/15-short-spear",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_short_spear_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "16",
+      "name": "Great Spear",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/16-great-spear",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_long_spear_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "253",
+      "name": "Spiked Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/253-spiked-gloves",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_spike_glove_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "254",
+      "name": "Iron Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/254-iron-gloves",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_iron_glove_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2371",
+      "name": "Fist of Butcher",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2371-fist-of-butcher",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_iron_glove_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "255",
+      "name": "Fox Claw Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/255-fox-claw-gloves",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_foxs_nail_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "256",
+      "name": "Cestus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/256-cestus",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_vipers_canine_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "257",
+      "name": "Viper Fang",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/257-viper-fang",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_vipers_canine_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "7",
+      "name": "Apprentice's Rod",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7-apprentices-rod",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_rod_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "308",
+      "name": "Buffalo's Horn",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/308-buffalos-horn",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_buffalo_horn_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "747",
+      "name": "Wand of Adept",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/747-wand-of-adept",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_wand_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "309",
+      "name": "Tears of Eva",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/309-tears-of-eva",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_tears_of_eva_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "100",
+      "name": "Voodoo Doll",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/100-voodoo-doll",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_voodoo_doll_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "311",
+      "name": "Crucifix of Blessing",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/311-crucifix-of-blessing",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_crucifix_of_blessing_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "8",
+      "name": "Willow Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8-willow-staff",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_willow_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "744",
+      "name": "Staff of Sentinel",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/744-staff-of-sentinel",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_cedar_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "754",
+      "name": "Red Sunset Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/754-red-sunset-staff",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_cedar_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "9",
+      "name": "Cedar Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/9-cedar-staff",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_cedar_staff_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "176",
+      "name": "Apprentice's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/176-apprentices-staff",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_staff_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "177",
+      "name": "Mage Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/177-mage-staff",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_staff_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "99",
+      "name": "Apprentice's Spellbook",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/99-apprentices-spellbook",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_spellbook_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "310",
+      "name": "Relic of the Saints",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/310-relic-of-the-saints",
+      "grade": "NG",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_spellbook_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "123",
+      "name": "Saber",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/123-saber",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_saber_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "69",
+      "name": "Bastard Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/69-bastard-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_bastard_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "125",
+      "name": "Spinebone Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/125-spinebone-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_spinebone_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "126",
+      "name": "Artisan's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/126-artisans-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_artisans_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "128",
+      "name": "Knight's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/128-knights-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_knights_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "127",
+      "name": "Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/127-crimson-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_crimson_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "130",
+      "name": "Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/130-elven-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_elven_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "129",
+      "name": "Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/129-sword-of-revolution",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_revolution_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2499",
+      "name": "Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2499-elven-long-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_elven_long_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "156",
+      "name": "Hand Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/156-hand-axe",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_hand_axe_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "166",
+      "name": "Heavy Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/166-heavy-mace",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_mace_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "167",
+      "name": "Scalpel",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/167-scalpel",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_scalpel_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "168",
+      "name": "Work Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/168-work-hammer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_work_hammer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "86",
+      "name": "Tomahawk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/86-tomahawk",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_tomahawk_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "157",
+      "name": "Spiked Club",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/157-spiked-club",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_spike_club_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "88",
+      "name": "Morning Star",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/88-morning-star",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_morning_star_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "158",
+      "name": "Tarbar",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/158-tarbar",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_tarbar_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "169",
+      "name": "Skull Breaker",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/169-skull-breaker",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_skull_breaker_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "172",
+      "name": "Heavy Bone Club",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/172-heavy-bone-club",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_bone_club_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "159",
+      "name": "Bonebreaker",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/159-bonebreaker",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_bonebreaker_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "274",
+      "name": "Reinforced Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/274-reinforced-bow",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_strengthening_bow_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "276",
+      "name": "Elven Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/276-elven-bow",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_elven_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "277",
+      "name": "Dark Elven Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/277-dark-elven-bow",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dark_elven_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "275",
+      "name": "Long Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/275-long-bow",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_long_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "278",
+      "name": "Gastraphetes",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/278-gastraphetes",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_gastraphetes_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "279",
+      "name": "Reinforced Long Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/279-reinforced-long-bow",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_strengthening_long_bow_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "280",
+      "name": "Light Crossbow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/280-light-crossbow",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_cyclone_bow_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "220",
+      "name": "Crafted Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/220-crafted-dagger",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_handiwork_dagger_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "221",
+      "name": "Assassin Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/221-assassin-knife",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_assassin_knife_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "222",
+      "name": "Poniard Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/222-poniard-dagger",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dirk_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "223",
+      "name": "Kukuri",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/223-kukuri",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_kukuri_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "1660",
+      "name": "Cursed Maingauche",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1660-cursed-maingauche",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_maingauche_i01.png",
+      "tier": 4
+    },
+    {
+      "id": "224",
+      "name": "Maingauche",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/224-maingauche",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_maingauche_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "225",
+      "name": "Mithril Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/225-mithril-dagger",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mithril_dagger_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "238",
+      "name": "Dagger of Mana",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/238-dagger-of-mana",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dagger_of_mana_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "239",
+      "name": "Mystic Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/239-mystic-knife",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mystic_knife_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "240",
+      "name": "Conjurer's Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/240-conjurers-knife",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_conjure_knife_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "241",
+      "name": "Shilen Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/241-shilen-knife",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_knife_o__silenus_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "5285",
+      "name": "Heavy Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5285-heavy-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7880",
+      "name": "Steel Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7880-steel-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_iron_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "124",
+      "name": "Two-Handed Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/124-two-handed-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_two_handed_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7881",
+      "name": "Titan Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7881-titan-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_giants_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "70",
+      "name": "Claymore",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/70-claymore",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_claymore_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "7896",
+      "name": "Titan Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7896-titan-hammer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_giants_hammer_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "291",
+      "name": "Trident",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/291-trident",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_trident_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "292",
+      "name": "Pike",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/292-pike",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_pike_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "295",
+      "name": "Dwarven Trident",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/295-dwarven-trident",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dwarven_trident_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "293",
+      "name": "War Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/293-war-hammer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_war_hammer_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "296",
+      "name": "Dwarven Pike",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/296-dwarven-pike",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dwarven_pike_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "93",
+      "name": "Winged Spear",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/93-winged-spear",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_winged_spear_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "294",
+      "name": "War Pick",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/294-war-pick",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_hammer_in_flames_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "297",
+      "name": "Glaive",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/297-glaive",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_glaive_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "258",
+      "name": "Bagh-Nakh",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/258-bagh-nakh",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_baghnakh_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "259",
+      "name": "Single-Edged Jamadhr",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/259-single-edged-jamadhr",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_single-edged_jamadhr_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "260",
+      "name": "Triple-Edged Jamadhr",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/260-triple-edged-jamadhr",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_triple-edged_jamadhr_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "261",
+      "name": "Bich'Hwa",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/261-bichhwa",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_bichhwa_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "262",
+      "name": "Scallop Jamadhr",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/262-scallop-jamadhr",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_scallop_jamadhr_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "7885",
+      "name": "Priest Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7885-priest-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_priest_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "83",
+      "name": "Sword of Magic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/83-sword-of-magic",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_magic_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "143",
+      "name": "Sword of Mystic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/143-sword-of-mystic",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_mystic_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "144",
+      "name": "Sword of Occult",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/144-sword-of-occult",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_occult_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "7886",
+      "name": "Sword of Magic Fog",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7886-sword-of-magic-fog",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_magic_fog_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "312",
+      "name": "Branch of Life",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/312-branch-of-life",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_branch_of_life_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "179",
+      "name": "Mace of Prayer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/179-mace-of-prayer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mace_of_prayer_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "180",
+      "name": "Mace of Judgment",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/180-mace-of-judgment",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mace_of_judgment_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "181",
+      "name": "Mace of Miracle",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/181-mace-of-miracle",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mace_of_miracle_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "182",
+      "name": "Doom Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/182-doom-hammer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_doom_hammer_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "316",
+      "name": "Sage's Blood",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/316-sages-blood",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_blood_of_saints_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "317",
+      "name": "Tome of Blood",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/317-tome-of-blood",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_tome_of_blood_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "318",
+      "name": "Crucifix of Blood",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/318-crucifix-of-blood",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_crucifix_of_blood_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "7890",
+      "name": "Priest Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7890-priest-mace",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mace_of_priest_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "321",
+      "name": "Demon Fangs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/321-demon-fangs",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_demon_fangs_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "189",
+      "name": "Staff of Life",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/189-staff-of-life",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_life_stick_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "178",
+      "name": "Bone Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/178-bone-staff",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_apprentices_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "183",
+      "name": "Mystic Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/183-mystic-staff",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_mystic_staff_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "184",
+      "name": "Conjuror's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/184-conjurors-staff",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_conjure_staff_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "185",
+      "name": "Staff of Mana",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/185-staff-of-mana",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_staff_of_mana_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "186",
+      "name": "Staff of Magic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/186-staff-of-magic",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_staff_of_magicpower_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "90",
+      "name": "Goat Head Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/90-goat-head-staff",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_goathead_staff_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "187",
+      "name": "Atuba Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/187-atuba-hammer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_atuba_hammer_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "188",
+      "name": "Ghost Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/188-ghost-staff",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_ghost_staff_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "190",
+      "name": "Atuba Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/190-atuba-mace",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_atuba_mace_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "101",
+      "name": "Scroll of Wisdom",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/101-scroll-of-wisdom",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_scroll_of_wisdom_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "313",
+      "name": "Temptation of Abyss",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/313-temptation-of-abyss",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_temptation_of_abyss_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "314",
+      "name": "Proof of Revenge",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/314-proof-of-revenge",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_proof_of_revenge_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "315",
+      "name": "Divine Tome",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/315-divine-tome",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_divine_tome_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34932",
+      "name": "Maingauche*Assassin Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34932-maingaucheassassin-knife",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "dual_dagger_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2516",
+      "name": "Saber*Saber",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2516-sabersaber",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2517",
+      "name": "Saber*Bastard Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2517-saberbastard-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2518",
+      "name": "Saber*Spinebone Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2518-saberspinebone-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2519",
+      "name": "Saber*Artisan's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2519-saberartisans-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2520",
+      "name": "Saber*Knight's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2520-saberknights-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2521",
+      "name": "Saber*Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2521-sabercrimson-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2522",
+      "name": "Saber*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2522-saberelven-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2525",
+      "name": "Bastard Sword*Bastard Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2525-bastard-swordbastard-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2526",
+      "name": "Bastard Sword*Spinebone Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2526-bastard-swordspinebone-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2527",
+      "name": "Bastard Sword*Artisan's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2527-bastard-swordartisans-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2528",
+      "name": "Bastard Sword*Knight's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2528-bastard-swordknights-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2533",
+      "name": "Spinebone Sword*Spinebone Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2533-spinebone-swordspinebone-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2534",
+      "name": "Spinebone Sword*Artisan's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2534-spinebone-swordartisans-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2535",
+      "name": "Spinebone Sword*Knight's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2535-spinebone-swordknights-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2540",
+      "name": "Artisan's Sword*Artisan's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2540-artisans-swordartisans-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2541",
+      "name": "Artisan's Sword*Knight's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2541-artisans-swordknights-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2546",
+      "name": "Knight's Sword*Knight's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2546-knights-swordknights-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2529",
+      "name": "Bastard Sword*Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2529-bastard-swordcrimson-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2530",
+      "name": "Bastard Sword*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2530-bastard-swordelven-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2536",
+      "name": "Spinebone Sword*Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2536-spinebone-swordcrimson-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2537",
+      "name": "Spinebone Sword*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2537-spinebone-swordelven-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2542",
+      "name": "Artisan's Sword*Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2542-artisans-swordcrimson-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2543",
+      "name": "Artisan's Sword*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2543-artisans-swordelven-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2547",
+      "name": "Knight's Sword*Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2547-knights-swordcrimson-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "2548",
+      "name": "Knight's Sword*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2548-knights-swordelven-sword",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "34896",
+      "name": "Spiked Club*Tomahawk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34896-spiked-clubtomahawk",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "34897",
+      "name": "Tarbar*Hand Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34897-tarbarhand-axe",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "34898",
+      "name": "Tarbar*Work Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34898-tarbarwork-hammer",
+      "grade": "D",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 5
+    },
+    {
+      "id": "72",
+      "name": "Stormbringer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/72-stormbringer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_stormbringer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "73",
+      "name": "Shamshir",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/73-shamshir",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_shamshir_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "74",
+      "name": "Katana",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/74-katana",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_katana_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "131",
+      "name": "Spirit Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/131-spirit-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_spirits_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "133",
+      "name": "Raid Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/133-raid-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_raid_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "75",
+      "name": "Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/75-caliburs",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_caliburs_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "76",
+      "name": "Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/76-sword-of-delusion",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_delusion_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "77",
+      "name": "Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/77-tsurugi",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_tsurugi_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "132",
+      "name": "Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/132-sword-of-limit",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_limit_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "134",
+      "name": "Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/134-sword-of-nightmare",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_nightmare_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "135",
+      "name": "Samurai Longsword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/135-samurai-longsword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_samurai_longsword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "160",
+      "name": "Battle Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/160-battle-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_battle_axe_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "89",
+      "name": "Big Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/89-big-hammer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_big_hammer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "161",
+      "name": "Silver Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/161-silver-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_war_pick_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "173",
+      "name": "Skull Graver",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/173-skull-graver",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_skull_graver_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2502",
+      "name": "Dwarven War Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2502-dwarven-war-hammer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dwarven_warhammer_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "162",
+      "name": "War Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/162-war-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_war_axe_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2503",
+      "name": "Yaksa Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2503-yaksa-mace",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_yaksa_mace_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "281",
+      "name": "Crystallized Ice Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/281-crystallized-ice-bow",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_crystallized_ice_bow_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "285",
+      "name": "Noble Elven Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/285-noble-elven-bow",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_noble_elven_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "282",
+      "name": "Elemental Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/282-elemental-bow",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_elemental_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "283",
+      "name": "Akat Long Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/283-akat-long-bow",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_akat_long_bow_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "286",
+      "name": "Eminence Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/286-eminence-bow",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_eminence_bow_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "226",
+      "name": "Cursed Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/226-cursed-dagger",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_cursed_dagger_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "232",
+      "name": "Dark Elven Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/232-dark-elven-dagger",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_darkelven_dagger_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "227",
+      "name": "Stiletto",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/227-stiletto",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_stiletto_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "231",
+      "name": "Grace Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/231-grace-dagger",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_grace_dagger_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "233",
+      "name": "Dark Screamer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/233-dark-screamer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dark_screamer_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "228",
+      "name": "Crystal Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/228-crystal-dagger",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_crystal_dagger_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "242",
+      "name": "Soulfire Dirk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/242-soulfire-dirk",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dagger_of_magicflame_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "71",
+      "name": "Flamberge",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/71-flamberge",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_flamberge_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7882",
+      "name": "Pa'agrian Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7882-paagrian-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_paagrio_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "5286",
+      "name": "Berserker Blade",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5286-berserker-blade",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_berserker_blade_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "7898",
+      "name": "Karik Horn",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7898-karik-horn",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_horn_of_karik_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7897",
+      "name": "Dwarven Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7897-dwarven-hammer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dwarven_hammer_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "96",
+      "name": "Scythe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/96-scythe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_scythe_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "298",
+      "name": "Orcish Glaive",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/298-orcish-glaive",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_orcish_glaive_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "302",
+      "name": "Body Slasher",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/302-body-slasher",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_body_slasher_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "94",
+      "name": "Bec de Corbin",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/94-bec-de-corbin",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_bech_de_corbin_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "95",
+      "name": "Poleaxe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/95-poleaxe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_poleaxe_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "301",
+      "name": "Scorpion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/301-scorpion",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_scorpion_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "303",
+      "name": "Widow Maker",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/303-widow-maker",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_widow_maker_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "299",
+      "name": "Orcish Poleaxe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/299-orcish-poleaxe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_orcish_poleaxe_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "263",
+      "name": "Chakram",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/263-chakram",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_chakram_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "4233",
+      "name": "Knuckle Duster",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4233-knuckle-duster",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_knuckle_dust_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "265",
+      "name": "Fisted Blade",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/265-fisted-blade",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_fist_blade_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "266",
+      "name": "Great Pata",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/266-great-pata",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_great_pata_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "7887",
+      "name": "Mysterious Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7887-mysterious-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_mystery_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "84",
+      "name": "Homunkulus's Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/84-homunkuluss-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_homunkuluss_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "145",
+      "name": "Sword of Whispering Death",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/145-sword-of-whispering-death",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_deathbreath_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7888",
+      "name": "Ecliptic Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7888-ecliptic-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_eclipse_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "193",
+      "name": "Stick of Faith",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/193-stick-of-faith",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_stick_of_faith_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "325",
+      "name": "Horn of Glory",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/325-horn-of-glory",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_horn_of_glory_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "174",
+      "name": "Nirvana Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/174-nirvana-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_nirvana_axe_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "196",
+      "name": "Stick of Eternity",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/196-stick-of-eternity",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_stick_of_eternity_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "201",
+      "name": "Club of Nature",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/201-club-of-nature",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_club_of_nature_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "202",
+      "name": "Mace of Underworld",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/202-mace-of-underworld",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_mace_of_underworld_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "326",
+      "name": "Heathen's Book",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/326-heathens-book",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_heathens_book_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7891",
+      "name": "Ecliptic Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7891-ecliptic-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_eclipse_axe_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "191",
+      "name": "Heavy Doom Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/191-heavy-doom-hammer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_doom_hammer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "192",
+      "name": "Crystal Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/192-crystal-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_crystal_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "194",
+      "name": "Heavy Doom Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/194-heavy-doom-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_doom_axe_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "195",
+      "name": "Cursed Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/195-cursed-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_cursed_staff_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "197",
+      "name": "Paradia Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/197-paradia-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_paradia_staff_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "198",
+      "name": "Inferno Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/198-inferno-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_inferno_staff_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "199",
+      "name": "Pa'agrian Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/199-paagrian-hammer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_paagrio_hammer_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "200",
+      "name": "Sage's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/200-sages-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_sages_staff_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "203",
+      "name": "Pa'agrian Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/203-paagrian-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_paagrio_axe_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "204",
+      "name": "Deadman's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/204-deadmans-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_deadmans_staff_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "205",
+      "name": "Ghoul's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/205-ghouls-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_ghouls_staff_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "206",
+      "name": "Demon's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/206-demons-staff",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_demons_staff_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "34933",
+      "name": "Crystal Dagger*Cursed Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34933-crystal-daggercursed-dagger",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "dual_dagger_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2523",
+      "name": "Saber*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2523-sabersword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2551",
+      "name": "Crimson Sword*Crimson Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2551-crimson-swordcrimson-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2552",
+      "name": "Crimson Sword*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2552-crimson-swordelven-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2555",
+      "name": "Elven Sword*Elven Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2555-elven-swordelven-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2531",
+      "name": "Bastard Sword*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2531-bastard-swordsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2538",
+      "name": "Spinebone Sword*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2538-spinebone-swordsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2544",
+      "name": "Artisan's Sword*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2544-artisans-swordsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2549",
+      "name": "Knight's Sword*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2549-knights-swordsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2524",
+      "name": "Saber*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2524-saberelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2532",
+      "name": "Bastard Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2532-bastard-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2539",
+      "name": "Spinebone Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2539-spinebone-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2545",
+      "name": "Artisan's Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2545-artisans-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2550",
+      "name": "Knight's Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2550-knights-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2553",
+      "name": "Crimson Sword*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2553-crimson-swordsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2556",
+      "name": "Elven Sword*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2556-elven-swordsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2554",
+      "name": "Crimson Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2554-crimson-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2557",
+      "name": "Elven Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2557-elven-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2558",
+      "name": "Sword of Revolution*Sword of Revolution",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2558-sword-of-revolutionsword-of-revolution",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2559",
+      "name": "Sword of Revolution*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2559-sword-of-revolutionelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2560",
+      "name": "Elven Long Sword*Elven Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2560-elven-long-swordelven-long-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2561",
+      "name": "Stormbringer*Stormbringer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2561-stormbringerstormbringer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2562",
+      "name": "Stormbringer*Shamshir",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2562-stormbringershamshir",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2563",
+      "name": "Stormbringer*Katana",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2563-stormbringerkatana",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2564",
+      "name": "Stormbringer*Spirit Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2564-stormbringerspirit-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2565",
+      "name": "Stormbringer*Raid Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2565-stormbringerraid-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2572",
+      "name": "Shamshir*Shamshir",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2572-shamshirshamshir",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2573",
+      "name": "Shamshir*Katana",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2573-shamshirkatana",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2574",
+      "name": "Shamshir*Spirit Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2574-shamshirspirit-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2575",
+      "name": "Shamshir*Raid Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2575-shamshirraid-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2582",
+      "name": "Katana*Katana",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2582-katanakatana",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2583",
+      "name": "Katana*Spirit Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2583-katanaspirit-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2584",
+      "name": "Katana*Raid Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2584-katanaraid-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2591",
+      "name": "Spirit Sword*Spirit Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2591-spirit-swordspirit-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2592",
+      "name": "Spirit Sword*Raid Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2592-spirit-swordraid-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "2599",
+      "name": "Raid Sword*Raid Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2599-raid-swordraid-sword",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "34899",
+      "name": "Tarbar*Tarbar",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34899-tarbartarbar",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34900",
+      "name": "Battle Axe*Battle Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34900-battle-axebattle-axe",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "34901",
+      "name": "Dwarven War Hammer*Dwarven War Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34901-dwarven-war-hammerdwarven-war-hammer",
+      "grade": "C",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 4
+    },
+    {
+      "id": "142",
+      "name": "Keshanberk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/142-keshanberk",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_kshanberk_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "79",
+      "name": "Sword of Damascus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/79-sword-of-damascus",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_damascus_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "91",
+      "name": "Heavy War Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/91-heavy-war-axe",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_heavy_war_axe_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "171",
+      "name": "Deadman's Glory",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/171-deadmans-glory",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_deadmans_glory_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "175",
+      "name": "Art of Battle Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/175-art-of-battle-axe",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_art_of_battle_axe_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "284",
+      "name": "Dark Elven Long Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/284-dark-elven-long-bow",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dark_elven_long_bow_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "287",
+      "name": "Bow of Peril",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/287-bow-of-peril",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_hazard_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "229",
+      "name": "Kris",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/229-kris",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_kris_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "234",
+      "name": "Demon's Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/234-demons-dagger",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_demons_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "243",
+      "name": "Hell Knife",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/243-hell-knife",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_hell_knife_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "78",
+      "name": "Great Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/78-great-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_great_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7883",
+      "name": "Guardian Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7883-guardian-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_guardians_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "7900",
+      "name": "Ice Storm Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7900-ice-storm-hammer",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_ice_storm_hammer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7901",
+      "name": "Star Buster",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7901-star-buster",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_star_buster_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "300",
+      "name": "Great Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/300-great-axe",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_great_axe_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "97",
+      "name": "Lance",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/97-lance",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_lancia_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "267",
+      "name": "Arthro Nail",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/267-arthro-nail",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_arthro_nail_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "268",
+      "name": "Bellion Cestus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/268-bellion-cestus",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_bellion_cestus_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "148",
+      "name": "Sword of Valhalla",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/148-sword-of-valhalla",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_valhalla_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7889",
+      "name": "Wizard's Tear",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7889-wizards-tear",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_tears_of_wizard_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "7892",
+      "name": "Spell Breaker",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7892-spell-breaker",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_spell_breaker_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7893",
+      "name": "Kaim Vanul's Bones",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7893-kaim-vanuls-bones",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_bone_of_kaim_vanul_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "92",
+      "name": "Sprite's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/92-sprites-staff",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_sprites_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "210",
+      "name": "Staff of Evil Spirits",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/210-staff-of-evil-spirits",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_staff_of_evil_sprit_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34934",
+      "name": "Demon's Dagger*Dark Screamer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34934-demons-daggerdark-screamer",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "dual_dagger_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2566",
+      "name": "Stormbringer*Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2566-stormbringercaliburs",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2567",
+      "name": "Stormbringer*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2567-stormbringersword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2568",
+      "name": "Stormbringer*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2568-stormbringersword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2569",
+      "name": "Stormbringer*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2569-stormbringersword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2570",
+      "name": "Stormbringer*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2570-stormbringertsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2576",
+      "name": "Shamshir*Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2576-shamshircaliburs",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2577",
+      "name": "Shamshir*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2577-shamshirsword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2578",
+      "name": "Shamshir*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2578-shamshirsword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2579",
+      "name": "Shamshir*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2579-shamshirsword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2580",
+      "name": "Shamshir*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2580-shamshirtsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2585",
+      "name": "Katana*Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2585-katanacaliburs",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2586",
+      "name": "Katana*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2586-katanasword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2587",
+      "name": "Katana*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2587-katanasword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2588",
+      "name": "Katana*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2588-katanasword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2589",
+      "name": "Katana*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2589-katanatsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2593",
+      "name": "Spirit Sword*Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2593-spirit-swordcaliburs",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2594",
+      "name": "Spirit Sword*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2594-spirit-swordsword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2595",
+      "name": "Spirit Sword*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2595-spirit-swordsword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2596",
+      "name": "Spirit Sword*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2596-spirit-swordsword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2597",
+      "name": "Spirit Sword*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2597-spirit-swordtsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2600",
+      "name": "Raid Sword*Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2600-raid-swordcaliburs",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2601",
+      "name": "Raid Sword*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2601-raid-swordsword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2602",
+      "name": "Raid Sword*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2602-raid-swordsword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2603",
+      "name": "Raid Sword*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2603-raid-swordsword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2604",
+      "name": "Raid Sword*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2604-raid-swordtsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2571",
+      "name": "Stormbringer*Samurai Long sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2571-stormbringersamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2606",
+      "name": "Caliburs*Caliburs",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2606-caliburscaliburs",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2607",
+      "name": "Caliburs*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2607-caliburssword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2608",
+      "name": "Caliburs*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2608-caliburssword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2609",
+      "name": "Caliburs*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2609-caliburssword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2610",
+      "name": "Caliburs*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2610-caliburstsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2612",
+      "name": "Sword of Limit*Sword of Limit",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2612-sword-of-limitsword-of-limit",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2613",
+      "name": "Sword of Limit*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2613-sword-of-limitsword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2614",
+      "name": "Sword of Limit*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2614-sword-of-limitsword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2615",
+      "name": "Sword of Limit*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2615-sword-of-limittsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2617",
+      "name": "Sword of Delusion*Sword of Delusion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2617-sword-of-delusionsword-of-delusion",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2618",
+      "name": "Sword of Delusion*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2618-sword-of-delusionsword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2619",
+      "name": "Sword of Delusion*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2619-sword-of-delusiontsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2621",
+      "name": "Sword of Nightmare*Sword of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2621-sword-of-nightmaresword-of-nightmare",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2622",
+      "name": "Sword of Nightmare*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2622-sword-of-nightmaretsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2624",
+      "name": "Tsurugi*Tsurugi",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2624-tsurugitsurugi",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2581",
+      "name": "Shamshir*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2581-shamshirsamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2590",
+      "name": "Katana*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2590-katanasamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2598",
+      "name": "Spirit Sword*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2598-spirit-swordsamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2605",
+      "name": "Raid Sword*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2605-raid-swordsamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2611",
+      "name": "Caliburs*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2611-caliburssamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2616",
+      "name": "Sword of Limit*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2616-sword-of-limitsamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2620",
+      "name": "Sword of Delusion*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2620-sword-of-delusionsamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2623",
+      "name": "Sword of Nightmare*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2623-sword-of-nightmaresamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2625",
+      "name": "Tsurugi*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2625-tsurugisamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "2626",
+      "name": "Samurai Long Sword*Samurai Long Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2626-samurai-long-swordsamurai-long-sword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34902",
+      "name": "War Axe*War Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34902-war-axewar-axe",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "38287",
+      "name": "War Axe*Yaksa Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/38287-war-axeyaksa-mace",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34903",
+      "name": "Yaksa Mace*Yaksa Mace",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34903-yaksa-maceyaksa-mace",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "40848",
+      "name": "Ecliptic Sword*Samurai Longsword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/40848-ecliptic-swordsamurai-longsword",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "38285",
+      "name": "Club of Nature*Club of Nature",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/38285-club-of-natureclub-of-nature",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "38286",
+      "name": "Mace of Underworld*Mace of Underworld",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/38286-mace-of-underworldmace-of-underworld",
+      "grade": "B",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "80",
+      "name": "Tallum Blade",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/80-tallum-blade",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_tallum_blade_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "2500",
+      "name": "Dark Legion's Edge",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2500-dark-legions-edge",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dark_legions_edge_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8678",
+      "name": "Sirra's Blade",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8678-sirras-blade",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_sirr_blade_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "2504",
+      "name": "Meteor Shower",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2504-meteor-shower",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_meteor_shower_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "164",
+      "name": "Elysian",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/164-elysian",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_elysian_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8680",
+      "name": "Barakiel's Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8680-barakiels-axe",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_barakiel_axe_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "288",
+      "name": "Carnage Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/288-carnage-bow",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_carnium_bow_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "289",
+      "name": "Soul Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/289-soul-bow",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_soul_bow_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8684",
+      "name": "Shyeed's Bow",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8684-shyeeds-bow",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_shyid_bow_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "235",
+      "name": "Bloody Orchid",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/235-bloody-orchid",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_bloody_orchid_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "236",
+      "name": "Soul Separator",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/236-soul-separator",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_soul_separator_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8682",
+      "name": "Naga Storm",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8682-naga-storm",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_naga_storm_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7884",
+      "name": "Infernal Master",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7884-infernal-master",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_inferno_master_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "81",
+      "name": "Dragon Slayer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/81-dragon-slayer",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dragon_slayer_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8679",
+      "name": "Sword of Ipos",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8679-sword-of-ipos",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_ipos_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7899",
+      "name": "Destroyer Hammer",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7899-destroyer-hammer",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_hammer_of_destroyer_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7902",
+      "name": "Doom Crusher",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7902-doom-crusher",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_doom_crusher_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8681",
+      "name": "Behemoth's Tuning Fork",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8681-behemoths-tuning-fork",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_tuning_fork_of_behemoth_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "98",
+      "name": "Halberd",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/98-halberd",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_halbard_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "305",
+      "name": "Tallum Glaive",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/305-tallum-glaive",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_tallum_glaive_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8683",
+      "name": "Tiphon's Spear",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8683-tiphons-spear",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_tiphon_spear_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "269",
+      "name": "Blood Tornado",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/269-blood-tornado",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_blood_tornado_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "270",
+      "name": "Dragon Grinder",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/270-dragon-grinder",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dragon_grinder_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8685",
+      "name": "Sobekk's Hurricane",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8685-sobekks-hurricane",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_sobekk_hurricane_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "150",
+      "name": "Elemental Sword",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/150-elemental-sword",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_elemental_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "151",
+      "name": "Sword of Miracles",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/151-sword-of-miracles",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_sword_of_miracle_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8686",
+      "name": "Themis' Tongue",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8686-themis-tongue",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_tongue_of_themis_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "7894",
+      "name": "Spiritual Eye",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7894-spiritual-eye",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_eye_of_soul_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "7895",
+      "name": "Flaming Dragon Skull",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/7895-flaming-dragon-skull",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dragon_flame_head_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8687",
+      "name": "Cabrio's Hand",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8687-cabrios-hand",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_hand_of_cabrio_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "212",
+      "name": "Dasparion's Staff",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/212-dasparions-staff",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dasparions_staff_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "213",
+      "name": "Branch of the Mother Tree",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/213-branch-of-the-mother-tree",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_worldtrees_branch_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8688",
+      "name": "Daimon Crystal",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8688-daimon-crystal",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_crystal_of_deamon_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "39443",
+      "name": "Bloody Orchid*Crystal Dagger",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/39443-bloody-orchidcrystal-dagger",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "dual_dagger_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "39445",
+      "name": "Soul Separator*Kris",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/39445-soul-separatorkris",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "dual_dagger_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34936",
+      "name": "Naga Storm*Kris",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34936-naga-stormkris",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "dual_dagger_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "5233",
+      "name": "Keshanberk*Keshanberk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5233-keshanberkkeshanberk",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "5705",
+      "name": "Keshanberk*Damascus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5705-keshanberkdamascus",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "5706",
+      "name": "Damascus*Damascus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5706-damascusdamascus",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "8938",
+      "name": "Tallum Blade*Damascus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/8938-tallum-bladedamascus",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "34905",
+      "name": "Heavy War Axe*Heavy War Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34905-heavy-war-axeheavy-war-axe",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "34907",
+      "name": "Deadman's Glory*Deadman's Glory",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34907-deadmans-glorydeadmans-glory",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "34909",
+      "name": "Art of Battle Axe*Art of Battle Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34909-art-of-battle-axeart-of-battle-axe",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "35518",
+      "name": "Meteor Shower*Art of Battle Axe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/35518-meteor-showerart-of-battle-axe",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "35514",
+      "name": "Meteor Shower*Deadman's Glory",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/35514-meteor-showerdeadmans-glory",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "40849",
+      "name": "Sword of Valhalla*Keshanberk",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/40849-sword-of-valhallakeshanberk",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "40851",
+      "name": "Wizard's Tear*Sword of Damascus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/40851-wizards-tearsword-of-damascus",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 2
+    },
+    {
+      "id": "40853",
+      "name": "Elemental Sword*Sword of Damascus",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/40853-elemental-swordsword-of-damascus",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_dual_sword_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "39437",
+      "name": "Spell Breaker*Spell Breaker",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/39437-spell-breakerspell-breaker",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 1
+    },
+    {
+      "id": "39439",
+      "name": "Spiritual Eye*Kaim Vanul's Bones",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/39439-spiritual-eyekaim-vanuls-bones",
+      "grade": "A",
+      "equipment": "weapon",
+      "icon": "weapon_r_dualblunt_i00.png",
+      "tier": 3
+    },
+    {
+      "id": "set-ng-magic-devotion-set",
+      "name": "Devotion Set (Robe)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Leather Helmet [ID 44]",
+        "Tunic of Devotion [ID 1101]",
+        "Stockings of Devotion [ID 1104]"
+      ],
+      "icon": "armor_t55_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "44",
+        "1101",
+        "1104"
+      ]
+    },
+    {
+      "id": "set-ng-magic-magic-set",
+      "name": "Magic Set (Robe)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Tunic of Magic [ID 1102]",
+        "Stockings of Magic [ID 1105]"
+      ],
+      "icon": "armor_t58_u_i00.png",
+      "tier": 4,
+      "partIds": [
+        "1102",
+        "1105"
+      ]
+    },
+    {
+      "id": "set-ng-light-wooden-set",
+      "name": "Wooden Set (Light)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Wooden Helmet [ID 43]",
+        "Wooden Breastplate [ID 23]",
+        "Wooden Gaiters [ID 2386]"
+      ],
+      "icon": "armor_t06_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "43",
+        "23",
+        "2386"
+      ]
+    },
+    {
+      "id": "set-ng-light-bone-set",
+      "name": "Bone Set (Light)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Bone Breastplate [ID 24]",
+        "Bone Gaiters [ID 31]"
+      ],
+      "icon": "armor_t32_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "24",
+        "31"
+      ]
+    },
+    {
+      "id": "set-ng-light-cotton-set",
+      "name": "Cotton Set (Light)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Cotton Shirt [ID 390]",
+        "Cotton Pants [ID 412]"
+      ],
+      "icon": "armor_t07_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "390",
+        "412"
+      ]
+    },
+    {
+      "id": "set-ng-light-hard-leather-set",
+      "name": "Hard Leather Set (Light)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Hard Leather Helmet [ID 1148]",
+        "Hard Leather Shirt [ID 27]",
+        "Hard Leather Gaiters [ID 33]"
+      ],
+      "icon": "armor_t30_u_i00.png",
+      "tier": 4,
+      "partIds": [
+        "1148",
+        "27",
+        "33"
+      ]
+    },
+    {
+      "id": "set-ng-heavy-piece-bone-set",
+      "name": "Piece Bone Set (Heavy)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Piece Bone Breastplate [ID 25]",
+        "Piece Bone Gaiters [ID 32]"
+      ],
+      "icon": "armor_t33_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "25",
+        "32"
+      ]
+    },
+    {
+      "id": "set-ng-heavy-bronze-set",
+      "name": "Bronze Set (Heavy)",
+      "grade": "NG",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Bronze Breastplate [ID 26]",
+        "Bronze Gaiters [ID 34]",
+        "Bone Shield [ID 625]"
+      ],
+      "icon": "armor_t34_u_i00.png",
+      "tier": 4,
+      "partIds": [
+        "26",
+        "34",
+        "625"
+      ]
+    },
+    {
+      "id": "set-d-magic-cursed-set",
+      "name": "Cursed Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Cursed Tunic [ID 432]",
+        "Cursed Stockings [ID 465]"
+      ],
+      "icon": "armor_t14_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "432",
+        "465"
+      ]
+    },
+    {
+      "id": "set-d-magic-elven-set",
+      "name": "Elven Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Elven Tunic [ID 433]",
+        "Elven Stockings [ID 466]"
+      ],
+      "icon": "armor_t11_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "433",
+        "466"
+      ]
+    },
+    {
+      "id": "set-d-magic-white-set",
+      "name": "White Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "White Tunic [ID 434]",
+        "Dark Stockings [ID 467]"
+      ],
+      "icon": "armor_t16_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "434",
+        "467"
+      ]
+    },
+    {
+      "id": "set-d-magic-mystics-set",
+      "name": "Mystic's Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Mystic's Tunic [ID 435]",
+        "Mystic's Stockings [ID 468]"
+      ],
+      "icon": "armor_t17_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "435",
+        "468"
+      ]
+    },
+    {
+      "id": "set-d-magic-knowledge-set",
+      "name": "Knowledge Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Tunic of Knowledge [ID 436]",
+        "Stockings of Knowledge [ID 469]",
+        "Gloves of Knowledge [ID 2447]"
+      ],
+      "icon": "armor_t41_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "436",
+        "469",
+        "2447"
+      ]
+    },
+    {
+      "id": "set-d-magic-elven-mithril-set",
+      "name": "Elven Mithril Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Elven Mithril Tunic [ID 437]",
+        "Elven Mithril Stockings [ID 470]",
+        "Elven Mithril Gloves [ID 2450]"
+      ],
+      "icon": "armor_t51_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "437",
+        "470",
+        "2450"
+      ]
+    },
+    {
+      "id": "set-d-magic-sages-rag-set",
+      "name": "Sage's Rag Set (Robe)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Sage's Worn Robe [ID 438]",
+        "Sage's Worn Gloves [ID 2451]"
+      ],
+      "icon": "armor_t44_ul_i00.png",
+      "tier": 4,
+      "partIds": [
+        "438",
+        "2451"
+      ]
+    },
+    {
+      "id": "set-d-light-puma-skin-set",
+      "name": "Puma Skin Set (Light)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Puma Skin Shirt [ID 391]",
+        "Puma Skin Gaiters [ID 413]"
+      ],
+      "icon": "armor_t09_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "391",
+        "413"
+      ]
+    },
+    {
+      "id": "set-d-light-lion-skin-set",
+      "name": "Lion Skin Set (Light)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Lion Skin Shirt [ID 392]",
+        "Lion Skin Gaiters [ID 414]"
+      ],
+      "icon": "armor_t18_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "392",
+        "414"
+      ]
+    },
+    {
+      "id": "set-d-light-reinforced-leather-set",
+      "name": "Reinforced Leather Set (Light)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Reinforced Leather Shirt [ID 394]",
+        "Reinforced Leather Gaiters [ID 416]",
+        "Reinforced Leather Boots [ID 2422]"
+      ],
+      "icon": "armor_t13_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "394",
+        "416",
+        "2422"
+      ]
+    },
+    {
+      "id": "set-d-light-mithril-banded-set",
+      "name": "Mithril Banded Set (Light)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Mithril Banded Mail [ID 393]",
+        "Mithril Banded Gaiters [ID 415]"
+      ],
+      "icon": "armor_t10_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "393",
+        "415"
+      ]
+    },
+    {
+      "id": "set-d-light-manticore-skin-set",
+      "name": "Manticore Skin Set (Light)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Manticore Skin Shirt [ID 395]",
+        "Manticore Skin Gaiters [ID 417]",
+        "Manticore Skin Boots [ID 2424]"
+      ],
+      "icon": "armor_t42_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "395",
+        "417",
+        "2424"
+      ]
+    },
+    {
+      "id": "set-d-light-salamander-skin-set",
+      "name": "Salamander Skin Set (Light)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Salamander Skin Mail [ID 396]",
+        "Salamander Skin Boots [ID 2427]"
+      ],
+      "icon": "armor_t45_ul_i00.png",
+      "tier": 4,
+      "partIds": [
+        "396",
+        "2427"
+      ]
+    },
+    {
+      "id": "set-d-heavy-ring-mail-set",
+      "name": "Ring Mail Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Ring Mail Breastplate [ID 347]",
+        "Iron Plate Gaiters [ID 376]"
+      ],
+      "icon": "armor_t12_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "347",
+        "376"
+      ]
+    },
+    {
+      "id": "set-d-heavy-scale-mail-set",
+      "name": "Scale Mail Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Scale Mail [ID 348]",
+        "Scale Gaiters [ID 377]"
+      ],
+      "icon": "armor_t08_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "348",
+        "377"
+      ]
+    },
+    {
+      "id": "set-d-heavy-mithril-set",
+      "name": "Mithril Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Mithril Helmet [ID 47]",
+        "Mithril Breastplate [ID 58]",
+        "Mithril Gaiters [ID 59]",
+        "Hoplon [ID 628]"
+      ],
+      "icon": "armor_t19_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "47",
+        "58",
+        "59",
+        "628"
+      ]
+    },
+    {
+      "id": "set-d-heavy-compound-scale-set",
+      "name": "Compound Scale Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Compound Scale Mail [ID 349]",
+        "Compound Scale Gaiters [ID 378]"
+      ],
+      "icon": "armor_t20_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "349",
+        "378"
+      ]
+    },
+    {
+      "id": "set-d-heavy-dwarven-scale-set",
+      "name": "Dwarven Scale Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Dwarven Scale Mail [ID 350]",
+        "Dwarven Scale Gaiters [ID 379]"
+      ],
+      "icon": "armor_t15_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "350",
+        "379"
+      ]
+    },
+    {
+      "id": "set-d-heavy-brigandine-set",
+      "name": "Brigandine Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Brigandine Helmet [ID 2411]",
+        "Brigandine Breastplate [ID 352]",
+        "Brigandine Gaiters [ID 2378]",
+        "Brigandine Shield [ID 2493]"
+      ],
+      "icon": "armor_t43_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "2411",
+        "352",
+        "2378",
+        "2493"
+      ]
+    },
+    {
+      "id": "set-d-heavy-half-plate-set",
+      "name": "Half Plate Set (Heavy)",
+      "grade": "D",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Half Plate Helmet [ID 2412]",
+        "Half Plate Armor [ID 353]",
+        "Half Plate Gaiters [ID 380]",
+        "Half Plate Shield [ID 2494]"
+      ],
+      "icon": "armor_t46_u_i00.png",
+      "tier": 4,
+      "partIds": [
+        "2412",
+        "353",
+        "380",
+        "2494"
+      ]
+    },
+    {
+      "id": "set-c-magic-karmian-set",
+      "name": "Karmian Set (Robe)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Karmian Tunic [ID 439]",
+        "Karmian Stockings [ID 471]",
+        "Karmian Gloves [ID 2454]",
+        "Karmian Boots [ID 2430]"
+      ],
+      "icon": "armor_t53_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "439",
+        "471",
+        "2454",
+        "2430"
+      ]
+    },
+    {
+      "id": "set-c-magic-seal-set",
+      "name": "Seal Set (Robe)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Robe of Seal [ID 440]",
+        "Gloves of Seal [ID 2457]",
+        "Boots of Seal [ID 2433]"
+      ],
+      "icon": "armor_t44_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "440",
+        "2457",
+        "2433"
+      ]
+    },
+    {
+      "id": "set-c-magic-demons-set",
+      "name": "Demon's Set (Robe)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Demon's Tunic [ID 441]",
+        "Demon's Stockings [ID 472]",
+        "Demon's Gloves [ID 2459]",
+        "Demon's Boots [ID 2435]"
+      ],
+      "icon": "armor_t54_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "441",
+        "472",
+        "2459",
+        "2435"
+      ]
+    },
+    {
+      "id": "set-c-magic-divine-set",
+      "name": "Divine Set (Robe)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Divine Tunic [ID 442]",
+        "Divine Stockings [ID 473]",
+        "Divine Gloves [ID 2463]",
+        "Divine Boots [ID 603]"
+      ],
+      "icon": "armor_t57_u_i00.png",
+      "tier": 4,
+      "partIds": [
+        "442",
+        "473",
+        "2463",
+        "603"
+      ]
+    },
+    {
+      "id": "set-c-light-reinforced-mithril-set",
+      "name": "Reinforced Mithril Set (Light)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Reinforced Mithril Shirt [ID 397]",
+        "Reinforced Mithril Gaiters [ID 2387]",
+        "Reinforced Mithril Gloves [ID 2452]",
+        "Reinforced Mithril Boots [ID 62]"
+      ],
+      "icon": "armor_t47_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "397",
+        "2387",
+        "2452",
+        "62"
+      ]
+    },
+    {
+      "id": "set-c-light-plated-leather-set",
+      "name": "Plated Leather Set (Light)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Plated Leather Shirt [ID 398]",
+        "Plated Leather Gaiters [ID 418]",
+        "Plated Leather Gloves [ID 2455]",
+        "Plated Leather Boots [ID 2431]"
+      ],
+      "icon": "armor_t47_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "398",
+        "418",
+        "2455",
+        "2431"
+      ]
+    },
+    {
+      "id": "set-c-light-rind-leather-set",
+      "name": "Rind Leather Set (Light)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Rind Leather Armor [ID 399]",
+        "Rind Leather Gaiters [ID 419]",
+        "Rind Leather Gloves [ID 2458]",
+        "Rind Leather Boots [ID 2434]"
+      ],
+      "icon": "armor_t49_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "399",
+        "419",
+        "2458",
+        "2434"
+      ]
+    },
+    {
+      "id": "set-c-light-theca-leather-set",
+      "name": "Theca Leather Set (Light)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Theca Leather Armor [ID 400]",
+        "Theca Leather Gaiters [ID 420]",
+        "Theca Leather Gloves [ID 2460]",
+        "Theca Leather Boots [ID 2436]"
+      ],
+      "icon": "armor_t63_u_i00.png",
+      "tier": 3,
+      "partIds": [
+        "400",
+        "420",
+        "2460",
+        "2436"
+      ]
+    },
+    {
+      "id": "set-c-light-drake-leather-set",
+      "name": "Drake Leather Set (Light)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Drake Leather Armor [ID 401]",
+        "Drake Leather Gloves [ID 2461]",
+        "Drake Leather Boots [ID 2437]"
+      ],
+      "icon": "armor_t21_ul_i00.png",
+      "tier": 4,
+      "partIds": [
+        "401",
+        "2461",
+        "2437"
+      ]
+    },
+    {
+      "id": "set-c-heavy-chain-mail-set",
+      "name": "Chain Mail Set (Heavy)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Chain Hood [ID 2413]",
+        "Chain Mail Shirt [ID 354]",
+        "Chain Gaiters [ID 381]",
+        "Chain Gauntlets [ID 2453]",
+        "Chain Boots [ID 2429]",
+        "Chain Shield [ID 2495]"
+      ],
+      "icon": "armor_t48_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "2413",
+        "354",
+        "381",
+        "2453",
+        "2429",
+        "2495"
+      ]
+    },
+    {
+      "id": "set-c-heavy-dwarven-chain-set",
+      "name": "Dwarven Chain Set (Heavy)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Dwarven Chain Mail Shirt [ID 355]",
+        "Dwarven Chain Gaiters [ID 382]",
+        "Dwarven Chain Gauntlets [ID 2456]",
+        "Dwarven Chain Boots [ID 2432]",
+        "Dwarven Chain Shield [ID 2496]"
+      ],
+      "icon": "armor_t60_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "355",
+        "382",
+        "2456",
+        "2432",
+        "2496"
+      ]
+    },
+    {
+      "id": "set-c-heavy-composite-set",
+      "name": "Composite Set (Heavy)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Composite Helmet [ID 517]",
+        "Composite Armor [ID 60]",
+        "Composite Gauntlets [ID 608]",
+        "Composite Boots [ID 64]",
+        "Composite Shield [ID 107]"
+      ],
+      "icon": "armor_t61_ul_i00.png",
+      "tier": 3,
+      "partIds": [
+        "517",
+        "60",
+        "608",
+        "64",
+        "107"
+      ]
+    },
+    {
+      "id": "set-c-heavy-plate-set",
+      "name": "Plate Set (Heavy)",
+      "grade": "C",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Full Plate Helmet [ID 2414]",
+        "Full Plate Armor [ID 356]",
+        "Full Plate Gauntlets [ID 2462]",
+        "Full Plate Boots [ID 2438]",
+        "Full Plate Shield [ID 2497]"
+      ],
+      "icon": "armor_t62_ul_i00.png",
+      "tier": 4,
+      "partIds": [
+        "2414",
+        "356",
+        "2462",
+        "2438",
+        "2497"
+      ]
+    },
+    {
+      "id": "set-b-magic-zubei-set",
+      "name": "Zubei Set (Robe)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Zubei's Helmet [ID 503]",
+        "Tunic of Zubei [ID 2397]",
+        "Stockings of Zubei [ID 2402]",
+        "Zubei's Gauntlets [ID 5712]",
+        "Zubei's Boots [ID 5728]"
+      ],
+      "icon": "armor_t56_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "503",
+        "2397",
+        "2402",
+        "5712",
+        "5728"
+      ]
+    },
+    {
+      "id": "set-b-magic-avadon-set",
+      "name": "Avadon Set (Robe)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Avadon Circlet [ID 2415]",
+        "Avadon Robe [ID 2406]",
+        "Avadon Gloves [ID 5716]",
+        "Avadon Boots [ID 5732]"
+      ],
+      "icon": "armor_t59_ul_i00.png",
+      "tier": 1,
+      "partIds": [
+        "2415",
+        "2406",
+        "5716",
+        "5732"
+      ]
+    },
+    {
+      "id": "set-b-magic-blue-wolf-set",
+      "name": "Blue Wolf Set (Robe)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Blue Wolf Helmet [ID 2416]",
+        "Blue Wolf Tunic [ID 2398]",
+        "Blue Wolf Stockings [ID 2403]",
+        "Blue Wolf Gloves [ID 5720]",
+        "Blue Wolf Boots [ID 5736]"
+      ],
+      "icon": "armor_t70_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2416",
+        "2398",
+        "2403",
+        "5720",
+        "5736"
+      ]
+    },
+    {
+      "id": "set-b-magic-doom-set",
+      "name": "Doom Set (Robe)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Doom Helmet [ID 2417]",
+        "Tunic of Doom [ID 2399]",
+        "Stockings of Doom [ID 2404]",
+        "Doom Gloves [ID 5724]",
+        "Doom Boots [ID 5740]"
+      ],
+      "icon": "armor_t73_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2417",
+        "2399",
+        "2404",
+        "5724",
+        "5740"
+      ]
+    },
+    {
+      "id": "set-b-light-zubei-set",
+      "name": "Zubei Set (Light)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Zubei's Helmet [ID 503]",
+        "Zubei's Leather Shirt [ID 2384]",
+        "Zubei's Leather Gaiters [ID 2388]",
+        "Zubei's Gauntlets [ID 5711]",
+        "Zubei's Boots [ID 5727]"
+      ],
+      "icon": "armor_t65_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "503",
+        "2384",
+        "2388",
+        "5711",
+        "5727"
+      ]
+    },
+    {
+      "id": "set-b-light-avadon-set",
+      "name": "Avadon Set (Light)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Avadon Circlet [ID 2415]",
+        "Avadon Leather Armor [ID 2390]",
+        "Avadon Gloves [ID 5715]",
+        "Avadon Boots [ID 5731]"
+      ],
+      "icon": "armor_t67_ul_i00.png",
+      "tier": 1,
+      "partIds": [
+        "2415",
+        "2390",
+        "5715",
+        "5731"
+      ]
+    },
+    {
+      "id": "set-b-light-blue-wolf-set",
+      "name": "Blue Wolf Set (Light)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Blue Wolf Helmet [ID 2416]",
+        "Blue Wolf Leather Armor [ID 2391]",
+        "Blue Wolf Gloves [ID 5719]",
+        "Blue Wolf Boots [ID 5735]"
+      ],
+      "icon": "armor_t69_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2416",
+        "2391",
+        "5719",
+        "5735"
+      ]
+    },
+    {
+      "id": "set-b-light-doom-set",
+      "name": "Doom Set (Light)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Doom Helmet [ID 2417]",
+        "Leather Armor of Doom [ID 2392]",
+        "Doom Gloves [ID 5723]",
+        "Doom Boots [ID 5739]"
+      ],
+      "icon": "armor_t72_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2417",
+        "2392",
+        "5723",
+        "5739"
+      ]
+    },
+    {
+      "id": "set-b-heavy-zubei-set",
+      "name": "Zubei Set (Heavy)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Zubei's Helmet [ID 503]",
+        "Zubei's Breastplate [ID 357]",
+        "Zubei's Gaiters [ID 383]",
+        "Zubei's Gauntlets [ID 5710]",
+        "Zubei's Boots [ID 5726]",
+        "Zubei's Shield [ID 633]"
+      ],
+      "icon": "armor_t64_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "503",
+        "357",
+        "383",
+        "5710",
+        "5726",
+        "633"
+      ]
+    },
+    {
+      "id": "set-b-heavy-avadon-set",
+      "name": "Avadon Set (Heavy)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Avadon Circlet [ID 2415]",
+        "Avadon Breastplate [ID 2376]",
+        "Avadon Gaiters [ID 2379]",
+        "Avadon Gloves [ID 5714]",
+        "Avadon Boots [ID 5730]",
+        "Avadon Shield [ID 673]"
+      ],
+      "icon": "armor_t66_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "2415",
+        "2376",
+        "2379",
+        "5714",
+        "5730",
+        "673"
+      ]
+    },
+    {
+      "id": "set-b-heavy-blue-wolf-set",
+      "name": "Blue Wolf Set (Heavy)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Blue Wolf Helmet [ID 2416]",
+        "Blue Wolf Breastplate [ID 358]",
+        "Blue Wolf Gaiters [ID 2380]",
+        "Blue Wolf Gloves [ID 5718]",
+        "Blue Wolf Boots [ID 5734]"
+      ],
+      "icon": "armor_t68_u_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2416",
+        "358",
+        "2380",
+        "5718",
+        "5734"
+      ]
+    },
+    {
+      "id": "set-b-heavy-doom-set",
+      "name": "Doom Set (Heavy)",
+      "grade": "B",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Doom Helmet [ID 2417]",
+        "Doom Plate Armor [ID 2381]",
+        "Doom Gloves [ID 5722]",
+        "Doom Boots [ID 5738]",
+        "Doom Shield [ID 110]"
+      ],
+      "icon": "armor_t71_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2417",
+        "2381",
+        "5722",
+        "5738",
+        "110"
+      ]
+    },
+    {
+      "id": "set-a-magic-tallum-set",
+      "name": "Tallum Set (Robe)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Tallum Helm [ID 547]",
+        "Tallum Tunic [ID 2400]",
+        "Tallum Stockings [ID 2405]",
+        "Tallum Gloves [ID 5770]",
+        "Tallum Boots [ID 5782]"
+      ],
+      "icon": "armor_t79_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "547",
+        "2400",
+        "2405",
+        "5770",
+        "5782"
+      ]
+    },
+    {
+      "id": "set-a-magic-dark-crystal-set",
+      "name": "Dark Crystal Set (Robe)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Dark Crystal Helmet [ID 512]",
+        "Dark Crystal Robe [ID 2407]",
+        "Dark Crystal Gloves [ID 5767]",
+        "Dark Crystal Boots [ID 5779]"
+      ],
+      "icon": "armor_t76_ul_i00.png",
+      "tier": 1,
+      "partIds": [
+        "512",
+        "2407",
+        "5767",
+        "5779"
+      ]
+    },
+    {
+      "id": "set-a-magic-nightmare-set",
+      "name": "Nightmare Set (Robe)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Helm of Nightmare [ID 2418]",
+        "Robe of Nightmare [ID 2408]",
+        "Gauntlets of Nightmare [ID 5773]",
+        "Boots of Nightmare [ID 5785]"
+      ],
+      "icon": "armor_t82_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2418",
+        "2408",
+        "5773",
+        "5785"
+      ]
+    },
+    {
+      "id": "set-a-magic-majestic-set",
+      "name": "Majestic Set (Robe)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Majestic Circlet [ID 2419]",
+        "Majestic Robe [ID 2409]",
+        "Majestic Gauntlets [ID 5776]",
+        "Majestic Boots [ID 5788]"
+      ],
+      "icon": "armor_t85_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2419",
+        "2409",
+        "5776",
+        "5788"
+      ]
+    },
+    {
+      "id": "set-a-light-dark-crystal-set",
+      "name": "Dark Crystal Set (Light)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Dark Crystal Helmet [ID 512]",
+        "Dark Crystal Leather Armor [ID 2385]",
+        "Dark Crystal Leggings [ID 2389]",
+        "Dark Crystal Gloves [ID 5766]",
+        "Dark Crystal Boots [ID 5778]"
+      ],
+      "icon": "armor_t75_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "512",
+        "2385",
+        "2389",
+        "5766",
+        "5778"
+      ]
+    },
+    {
+      "id": "set-a-light-tallum-set",
+      "name": "Tallum Set (Light)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Tallum Helm [ID 547]",
+        "Tallum Leather Armor [ID 2393]",
+        "Tallum Gloves [ID 5769]",
+        "Tallum Boots [ID 5781]"
+      ],
+      "icon": "armor_t78_ul_i00.png",
+      "tier": 1,
+      "partIds": [
+        "547",
+        "2393",
+        "5769",
+        "5781"
+      ]
+    },
+    {
+      "id": "set-a-light-nightmare-set",
+      "name": "Nightmare Set (Light)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Helm of Nightmare [ID 2418]",
+        "Leather Armor of Nightmare [ID 2394]",
+        "Gauntlets of Nightmare [ID 5772]",
+        "Boots of Nightmare [ID 5784]"
+      ],
+      "icon": "armor_t81_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2418",
+        "2394",
+        "5772",
+        "5784"
+      ]
+    },
+    {
+      "id": "set-a-light-majestic-set",
+      "name": "Majestic Set (Light)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Majestic Circlet [ID 2419]",
+        "Majestic Leather Armor [ID 2395]",
+        "Majestic Gauntlets [ID 5775]",
+        "Majestic Boots [ID 5787]"
+      ],
+      "icon": "armor_t84_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2419",
+        "2395",
+        "5775",
+        "5787"
+      ]
+    },
+    {
+      "id": "set-a-heavy-dark-crystal-set",
+      "name": "Dark Crystal Set (Heavy)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Dark Crystal Helmet [ID 512]",
+        "Dark Crystal Breastplate [ID 365]",
+        "Dark Crystal Gaiters [ID 388]",
+        "Dark Crystal Gloves [ID 5765]",
+        "Dark Crystal Boots [ID 5777]",
+        "Dark Crystal Shield [ID 641]"
+      ],
+      "icon": "armor_t74_u_i00.png",
+      "tier": 1,
+      "partIds": [
+        "512",
+        "365",
+        "388",
+        "5765",
+        "5777",
+        "641"
+      ]
+    },
+    {
+      "id": "set-a-heavy-tallum-set",
+      "name": "Tallum Set (Heavy)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Tallum Helm [ID 547]",
+        "Tallum Plate Armor [ID 2382]",
+        "Tallum Gloves [ID 5768]",
+        "Tallum Boots [ID 5780]"
+      ],
+      "icon": "armor_t77_ul_i00.png",
+      "tier": 1,
+      "partIds": [
+        "547",
+        "2382",
+        "5768",
+        "5780"
+      ]
+    },
+    {
+      "id": "set-a-heavy-nightmare-set",
+      "name": "Nightmare Set (Heavy)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Helm of Nightmare [ID 2418]",
+        "Armor of Nightmare [ID 374]",
+        "Gauntlets of Nightmare [ID 5771]",
+        "Boots of Nightmare [ID 5783]",
+        "Shield of Nightmare [ID 2498]"
+      ],
+      "icon": "armor_t80_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2418",
+        "374",
+        "5771",
+        "5783",
+        "2498"
+      ]
+    },
+    {
+      "id": "set-a-heavy-majestic-set",
+      "name": "Majestic Set (Heavy)",
+      "grade": "A",
+      "equipment": "armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/posts/post/803-all-armor-and-sets",
+      "parts": [
+        "Majestic Circlet [ID 2419]",
+        "Majestic Plate Armor [ID 2383]",
+        "Majestic Gauntlets [ID 5774]",
+        "Majestic Boots [ID 5786]"
+      ],
+      "icon": "armor_t83_ul_i00.png",
+      "tier": 2,
+      "partIds": [
+        "2419",
+        "2383",
+        "5774",
+        "5786"
+      ]
+    },
+    {
+      "id": "44",
+      "name": "Leather Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/44-leather-helmet",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "1101",
+      "name": "Tunic of Devotion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1101-tunic-of-devotion",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t55_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "1104",
+      "name": "Stockings of Devotion",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1104-stockings-of-devotion",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t55_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "1102",
+      "name": "Tunic of Magic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1102-tunic-of-magic",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_t58_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "1105",
+      "name": "Stockings of Magic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1105-stockings-of-magic",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_t58_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "43",
+      "name": "Wooden Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/43-wooden-helmet",
+      "grade": "NG",
+      "tier": 2,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "23",
+      "name": "Wooden Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/23-wooden-breastplate",
+      "grade": "NG",
+      "tier": 2,
+      "icon": "armor_t06_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2386",
+      "name": "Wooden Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2386-wooden-gaiters",
+      "grade": "NG",
+      "tier": 2,
+      "icon": "armor_t06_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "24",
+      "name": "Bone Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/24-bone-breastplate",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t32_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "31",
+      "name": "Bone Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/31-bone-gaiters",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t32_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "390",
+      "name": "Cotton Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/390-cotton-shirt",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t07_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "412",
+      "name": "Cotton Pants",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/412-cotton-pants",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t07_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "1148",
+      "name": "Hard Leather Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1148-hard-leather-helmet",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "27",
+      "name": "Hard Leather Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/27-hard-leather-shirt",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_t30_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "33",
+      "name": "Hard Leather Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/33-hard-leather-gaiters",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_t30_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "25",
+      "name": "Piece Bone Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/25-piece-bone-breastplate",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t33_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "32",
+      "name": "Piece Bone Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/32-piece-bone-gaiters",
+      "grade": "NG",
+      "tier": 3,
+      "icon": "armor_t33_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "26",
+      "name": "Bronze Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/26-bronze-breastplate",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_t34_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "34",
+      "name": "Bronze Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/34-bronze-gaiters",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "armor_t34_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "625",
+      "name": "Bone Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/625-bone-shield",
+      "grade": "NG",
+      "tier": 4,
+      "icon": "shield_bone_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "432",
+      "name": "Cursed Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/432-cursed-tunic",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t14_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "465",
+      "name": "Cursed Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/465-cursed-stockings",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t14_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "433",
+      "name": "Elven Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/433-elven-tunic",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t11_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "466",
+      "name": "Elven Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/466-elven-stockings",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t11_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "434",
+      "name": "White Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/434-white-tunic",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t16_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "467",
+      "name": "Dark Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/467-dark-stockings",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t16_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "435",
+      "name": "Mystic's Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/435-mystics-tunic",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t17_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "468",
+      "name": "Mystic's Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/468-mystics-stockings",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t17_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "436",
+      "name": "Tunic of Knowledge",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/436-tunic-of-knowledge",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t41_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "469",
+      "name": "Stockings of Knowledge",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/469-stockings-of-knowledge",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t41_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2447",
+      "name": "Gloves of Knowledge",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2447-gloves-of-knowledge",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t41_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "437",
+      "name": "Elven Mithril Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/437-elven-mithril-tunic",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t51_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "470",
+      "name": "Elven Mithril Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/470-elven-mithril-stockings",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t51_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2450",
+      "name": "Elven Mithril Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2450-elven-mithril-gloves",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t51_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "438",
+      "name": "Sage's Worn Robe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/438-sages-worn-robe",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_t44_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2451",
+      "name": "Sage's Worn Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2451-sages-worn-gloves",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_t44_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "391",
+      "name": "Puma Skin Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/391-puma-skin-shirt",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t09_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "413",
+      "name": "Puma Skin Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/413-puma-skin-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t09_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "392",
+      "name": "Lion Skin Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/392-lion-skin-shirt",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t18_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "414",
+      "name": "Lion Skin Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/414-lion-skin-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t18_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "394",
+      "name": "Reinforced Leather Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/394-reinforced-leather-shirt",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t13_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "416",
+      "name": "Reinforced Leather Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/416-reinforced-leather-gaiters",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t13_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2422",
+      "name": "Reinforced Leather Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2422-reinforced-leather-boots",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t13_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "393",
+      "name": "Mithril Banded Mail",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/393-mithril-banded-mail",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t10_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "415",
+      "name": "Mithril Banded Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/415-mithril-banded-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t10_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "395",
+      "name": "Manticore Skin Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/395-manticore-skin-shirt",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t42_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "417",
+      "name": "Manticore Skin Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/417-manticore-skin-gaiters",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t42_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2424",
+      "name": "Manticore Skin Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2424-manticore-skin-boots",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t42_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "396",
+      "name": "Salamander Skin Mail",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/396-salamander-skin-mail",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_t45_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2427",
+      "name": "Salamander Skin Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2427-salamander-skin-boots",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_t45_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "347",
+      "name": "Ring Mail Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/347-ring-mail-breastplate",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t12_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "376",
+      "name": "Iron Plate Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/376-iron-plate-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t12_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "348",
+      "name": "Scale Mail",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/348-scale-mail",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t08_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "377",
+      "name": "Scale Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/377-scale-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t08_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "47",
+      "name": "Mithril Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/47-mithril-helmet",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "58",
+      "name": "Mithril Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/58-mithril-breastplate",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t19_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "59",
+      "name": "Mithril Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/59-mithril-gaiters",
+      "grade": "D",
+      "tier": 2,
+      "icon": "armor_t19_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "628",
+      "name": "Hoplon",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/628-hoplon",
+      "grade": "D",
+      "tier": 2,
+      "icon": "shield_hoplon_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "349",
+      "name": "Compound Scale Mail",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/349-compound-scale-mail",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t20_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "378",
+      "name": "Compound Scale Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/378-compound-scale-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t20_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "350",
+      "name": "Dwarven Scale Mail",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/350-dwarven-scale-mail",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t15_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "379",
+      "name": "Dwarven Scale Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/379-dwarven-scale-gaiters",
+      "grade": "D",
+      "tier": 1,
+      "icon": "armor_t15_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2411",
+      "name": "Brigandine Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2411-brigandine-helmet",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "352",
+      "name": "Brigandine Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/352-brigandine-breastplate",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t43_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2378",
+      "name": "Brigandine Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2378-brigandine-gaiters",
+      "grade": "D",
+      "tier": 3,
+      "icon": "armor_t43_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2493",
+      "name": "Brigandine Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2493-brigandine-shield",
+      "grade": "D",
+      "tier": 3,
+      "icon": "shield_brigandine_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2412",
+      "name": "Half Plate Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2412-half-plate-helmet",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "353",
+      "name": "Half Plate Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/353-half-plate-armor",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_t46_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "380",
+      "name": "Half Plate Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/380-half-plate-gaiters",
+      "grade": "D",
+      "tier": 4,
+      "icon": "armor_t46_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2494",
+      "name": "Half Plate Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2494-half-plate-shield",
+      "grade": "D",
+      "tier": 4,
+      "icon": "shield_plate_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "439",
+      "name": "Karmian Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/439-karmian-tunic",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t53_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "471",
+      "name": "Karmian Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/471-karmian-stockings",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t53_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2454",
+      "name": "Karmian Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2454-karmian-gloves",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t53_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2430",
+      "name": "Karmian Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2430-karmian-boots",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t53_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "440",
+      "name": "Robe of Seal",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/440-robe-of-seal",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t44_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2457",
+      "name": "Gloves of Seal",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2457-gloves-of-seal",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t44_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2433",
+      "name": "Boots of Seal",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2433-boots-of-seal",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t44_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "441",
+      "name": "Demon's Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/441-demons-tunic",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t54_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "472",
+      "name": "Demon's Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/472-demons-stockings",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t54_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2459",
+      "name": "Demon's Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2459-demons-gloves",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t54_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2435",
+      "name": "Demon's Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2435-demons-boots",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t54_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "442",
+      "name": "Divine Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/442-divine-tunic",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t57_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "473",
+      "name": "Divine Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/473-divine-stockings",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t57_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2463",
+      "name": "Divine Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2463-divine-gloves",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t57_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "603",
+      "name": "Divine Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/603-divine-boots",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t67_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "397",
+      "name": "Reinforced Mithril Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/397-reinforced-mithril-shirt",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t47_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2387",
+      "name": "Reinforced Mithril Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2387-reinforced-mithril-gaiters",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t47_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2452",
+      "name": "Reinforced Mithril Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2452-reinforced-mithril-gloves",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t47_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "62",
+      "name": "Reinforced Mithril Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/62-reinforced-mithril-boots",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t42_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "398",
+      "name": "Plated Leather Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/398-plated-leather-shirt",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t47_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "418",
+      "name": "Plated Leather Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/418-plated-leather-gaiters",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t47_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2455",
+      "name": "Plated Leather Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2455-plated-leather-gloves",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t47_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2431",
+      "name": "Plated Leather Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2431-plated-leather-boots",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t47_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "399",
+      "name": "Rind Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/399-rind-leather-armor",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t49_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "419",
+      "name": "Rind Leather Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/419-rind-leather-gaiters",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t49_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2458",
+      "name": "Rind Leather Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2458-rind-leather-gloves",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t49_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2434",
+      "name": "Rind Leather Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2434-rind-leather-boots",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t49_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "400",
+      "name": "Theca Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/400-theca-leather-armor",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t63_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "420",
+      "name": "Theca Leather Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/420-theca-leather-gaiters",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t63_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2460",
+      "name": "Theca Leather Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2460-theca-leather-gloves",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t63_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2436",
+      "name": "Theca Leather Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2436-theca-leather-boots",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t63_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "401",
+      "name": "Drake Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/401-drake-leather-armor",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t21_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2461",
+      "name": "Drake Leather Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2461-drake-leather-gloves",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t21_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2437",
+      "name": "Drake Leather Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2437-drake-leather-boots",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t21_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2413",
+      "name": "Chain Hood",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2413-chain-hood",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "354",
+      "name": "Chain Mail Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/354-chain-mail-shirt",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t48_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "381",
+      "name": "Chain Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/381-chain-gaiters",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t48_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2453",
+      "name": "Chain Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2453-chain-gauntlets",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t48_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2429",
+      "name": "Chain Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2429-chain-boots",
+      "grade": "C",
+      "tier": 1,
+      "icon": "armor_t48_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2495",
+      "name": "Chain Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2495-chain-shield",
+      "grade": "C",
+      "tier": 1,
+      "icon": "shield_chain_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "355",
+      "name": "Dwarven Chain Mail Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/355-dwarven-chain-mail-shirt",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t60_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "382",
+      "name": "Dwarven Chain Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/382-dwarven-chain-gaiters",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t60_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2456",
+      "name": "Dwarven Chain Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2456-dwarven-chain-gauntlets",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t60_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2432",
+      "name": "Dwarven Chain Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2432-dwarven-chain-boots",
+      "grade": "C",
+      "tier": 2,
+      "icon": "armor_t60_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2496",
+      "name": "Dwarven Chain Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2496-dwarven-chain-shield",
+      "grade": "C",
+      "tier": 2,
+      "icon": "shield_dwarven_chain_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "517",
+      "name": "Composite Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/517-composite-helmet",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "60",
+      "name": "Composite Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/60-composite-armor",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t61_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "608",
+      "name": "Composite Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/608-composite-gauntlets",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t61_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "64",
+      "name": "Composite Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/64-composite-boots",
+      "grade": "C",
+      "tier": 3,
+      "icon": "armor_t61_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "107",
+      "name": "Composite Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/107-composite-shield",
+      "grade": "C",
+      "tier": 3,
+      "icon": "shield_composite_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2414",
+      "name": "Full Plate Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2414-full-plate-helmet",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "356",
+      "name": "Full Plate Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/356-full-plate-armor",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t62_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2462",
+      "name": "Full Plate Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2462-full-plate-gauntlets",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t62_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2438",
+      "name": "Full Plate Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2438-full-plate-boots",
+      "grade": "C",
+      "tier": 4,
+      "icon": "armor_t62_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2497",
+      "name": "Full Plate Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2497-full-plate-shield",
+      "grade": "C",
+      "tier": 4,
+      "icon": "shield_full_plate_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "503",
+      "name": "Zubei's Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/503-zubeis-helmet",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2397",
+      "name": "Tunic of Zubei",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2397-tunic-of-zubei",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t56_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2402",
+      "name": "Stockings of Zubei",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2402-stockings-of-zubei",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t56_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5712",
+      "name": "Zubei's Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5712-zubeis-gauntlets",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t56_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5728",
+      "name": "Zubei's Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5728-zubeis-boots",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t56_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2415",
+      "name": "Avadon Circlet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2415-avadon-circlet",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2406",
+      "name": "Avadon Robe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2406-avadon-robe",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t59_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5716",
+      "name": "Avadon Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5716-avadon-gloves",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t59_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5732",
+      "name": "Avadon Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5732-avadon-boots",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t59_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2416",
+      "name": "Blue Wolf Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2416-blue-wolf-helmet",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2398",
+      "name": "Blue Wolf Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2398-blue-wolf-tunic",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t70_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2403",
+      "name": "Blue Wolf Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2403-blue-wolf-stockings",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t70_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5720",
+      "name": "Blue Wolf Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5720-blue-wolf-gloves",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t70_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5736",
+      "name": "Blue Wolf Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5736-blue-wolf-boots",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t70_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2417",
+      "name": "Doom Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2417-doom-helmet",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2399",
+      "name": "Tunic of Doom",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2399-tunic-of-doom",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t73_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2404",
+      "name": "Stockings of Doom",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2404-stockings-of-doom",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t73_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5724",
+      "name": "Doom Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5724-doom-gloves",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t73_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5740",
+      "name": "Doom Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5740-doom-boots",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t73_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2384",
+      "name": "Zubei's Leather Shirt",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2384-zubeis-leather-shirt",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t65_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2388",
+      "name": "Zubei's Leather Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2388-zubeis-leather-gaiters",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t65_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5711",
+      "name": "Zubei's Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5711-zubeis-gauntlets",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t65_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5727",
+      "name": "Zubei's Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5727-zubeis-boots",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t65_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2390",
+      "name": "Avadon Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2390-avadon-leather-armor",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t67_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5715",
+      "name": "Avadon Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5715-avadon-gloves",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t67_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5731",
+      "name": "Avadon Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5731-avadon-boots",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t67_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2391",
+      "name": "Blue Wolf Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2391-blue-wolf-leather-armor",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t69_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5719",
+      "name": "Blue Wolf Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5719-blue-wolf-gloves",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t69_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5735",
+      "name": "Blue Wolf Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5735-blue-wolf-boots",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t69_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2392",
+      "name": "Leather Armor of Doom",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2392-leather-armor-of-doom",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t72_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5723",
+      "name": "Doom Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5723-doom-gloves",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t72_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5739",
+      "name": "Doom Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5739-doom-boots",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t72_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "357",
+      "name": "Zubei's Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/357-zubeis-breastplate",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t64_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "383",
+      "name": "Zubei's Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/383-zubeis-gaiters",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t64_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5710",
+      "name": "Zubei's Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5710-zubeis-gauntlets",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t64_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5726",
+      "name": "Zubei's Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5726-zubeis-boots",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t64_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "633",
+      "name": "Zubei's Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/633-zubeis-shield",
+      "grade": "B",
+      "tier": 1,
+      "icon": "shield_shrnoens_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2376",
+      "name": "Avadon Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2376-avadon-breastplate",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t66_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2379",
+      "name": "Avadon Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2379-avadon-gaiters",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t66_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5714",
+      "name": "Avadon Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5714-avadon-gloves",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t66_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5730",
+      "name": "Avadon Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5730-avadon-boots",
+      "grade": "B",
+      "tier": 1,
+      "icon": "armor_t66_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "673",
+      "name": "Avadon Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/673-avadon-shield",
+      "grade": "B",
+      "tier": 1,
+      "icon": "shield_avadon_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "358",
+      "name": "Blue Wolf Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/358-blue-wolf-breastplate",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t68_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2380",
+      "name": "Blue Wolf Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2380-blue-wolf-gaiters",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t68_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5718",
+      "name": "Blue Wolf Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5718-blue-wolf-gloves",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t68_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5734",
+      "name": "Blue Wolf Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5734-blue-wolf-boots",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t68_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2381",
+      "name": "Doom Plate Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2381-doom-plate-armor",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t71_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5722",
+      "name": "Doom Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5722-doom-gloves",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t71_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5738",
+      "name": "Doom Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5738-doom-boots",
+      "grade": "B",
+      "tier": 2,
+      "icon": "armor_t71_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "110",
+      "name": "Doom Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/110-doom-shield",
+      "grade": "B",
+      "tier": 2,
+      "icon": "shield_doom_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "547",
+      "name": "Tallum Helm",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/547-tallum-helm",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2400",
+      "name": "Tallum Tunic",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2400-tallum-tunic",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t79_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2405",
+      "name": "Tallum Stockings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2405-tallum-stockings",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t79_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5770",
+      "name": "Tallum Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5770-tallum-gloves",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t79_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5782",
+      "name": "Tallum Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5782-tallum-boots",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t79_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "512",
+      "name": "Dark Crystal Helmet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/512-dark-crystal-helmet",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2407",
+      "name": "Dark Crystal Robe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2407-dark-crystal-robe",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t76_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5767",
+      "name": "Dark Crystal Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5767-dark-crystal-gloves",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t76_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5779",
+      "name": "Dark Crystal Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5779-dark-crystal-boots",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t76_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2418",
+      "name": "Helm of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2418-helm-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2408",
+      "name": "Robe of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2408-robe-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t82_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5773",
+      "name": "Gauntlets of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5773-gauntlets-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t82_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5785",
+      "name": "Boots of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5785-boots-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t82_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2419",
+      "name": "Majestic Circlet",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2419-majestic-circlet",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_leather_helmet_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2409",
+      "name": "Majestic Robe",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2409-majestic-robe",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t85_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5776",
+      "name": "Majestic Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5776-majestic-gauntlets",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t85_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5788",
+      "name": "Majestic Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5788-majestic-boots",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t85_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2385",
+      "name": "Dark Crystal Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2385-dark-crystal-leather-armor",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t75_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2389",
+      "name": "Dark Crystal Leggings",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2389-dark-crystal-leggings",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t75_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5766",
+      "name": "Dark Crystal Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5766-dark-crystal-gloves",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t75_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5778",
+      "name": "Dark Crystal Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5778-dark-crystal-boots",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t75_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2393",
+      "name": "Tallum Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2393-tallum-leather-armor",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t78_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5769",
+      "name": "Tallum Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5769-tallum-gloves",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t78_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5781",
+      "name": "Tallum Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5781-tallum-boots",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t78_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2394",
+      "name": "Leather Armor of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2394-leather-armor-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t81_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5772",
+      "name": "Gauntlets of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5772-gauntlets-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t81_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5784",
+      "name": "Boots of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5784-boots-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t81_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2395",
+      "name": "Majestic Leather Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2395-majestic-leather-armor",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t84_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5775",
+      "name": "Majestic Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5775-majestic-gauntlets",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t84_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5787",
+      "name": "Majestic Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5787-majestic-boots",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t84_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "365",
+      "name": "Dark Crystal Breastplate",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/365-dark-crystal-breastplate",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t74_u_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "388",
+      "name": "Dark Crystal Gaiters",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/388-dark-crystal-gaiters",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t74_l_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5765",
+      "name": "Dark Crystal Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5765-dark-crystal-gloves",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t74_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5777",
+      "name": "Dark Crystal Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5777-dark-crystal-boots",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t74_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "641",
+      "name": "Dark Crystal Shield",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/641-dark-crystal-shield",
+      "grade": "A",
+      "tier": 1,
+      "icon": "shield_dark_crystal_shield_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2382",
+      "name": "Tallum Plate Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2382-tallum-plate-armor",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t77_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5768",
+      "name": "Tallum Gloves",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5768-tallum-gloves",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t77_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5780",
+      "name": "Tallum Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5780-tallum-boots",
+      "grade": "A",
+      "tier": 1,
+      "icon": "armor_t77_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "374",
+      "name": "Armor of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/374-armor-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t80_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5771",
+      "name": "Gauntlets of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5771-gauntlets-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t80_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5783",
+      "name": "Boots of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5783-boots-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t80_b_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2498",
+      "name": "Shield of Nightmare",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2498-shield-of-nightmare",
+      "grade": "A",
+      "tier": 2,
+      "icon": "shield_shield_of_nightmare_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "2383",
+      "name": "Majestic Plate Armor",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2383-majestic-plate-armor",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t83_ul_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5774",
+      "name": "Majestic Gauntlets",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5774-majestic-gauntlets",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t83_g_i00.png",
+      "equipment": "armor-part"
+    },
+    {
+      "id": "5786",
+      "name": "Majestic Boots",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5786-majestic-boots",
+      "grade": "A",
+      "tier": 2,
+      "icon": "armor_t83_b_i00.png",
+      "equipment": "armor-part"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/build/
+prices.json
+prices.json.bak
+craft_state.json
+craft_armor_state.json
+craft_weapon_state.json
+interface_language.txt
+startup-error.log
+*.tmp
+/craft-layout-before.zip
+__pycache__/

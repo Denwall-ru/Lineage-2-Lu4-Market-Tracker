@@ -1,0 +1,455 @@
+{
+  "items": [
+    {
+      "id": "729",
+      "name": "Scroll: Enchant Weapon (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/729-scroll-enchant-weapon-a-grade",
+      "enchantRank": 43
+    },
+    {
+      "id": "730",
+      "name": "Scroll: Enchant Armor (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/730-scroll-enchant-armor-a-grade",
+      "enchantRank": 42
+    },
+    {
+      "id": "731",
+      "name": "Crystal Scroll: Enchant Weapon (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/731-crystal-scroll-enchant-weapon-a-grade",
+      "enchantRank": 45
+    },
+    {
+      "id": "732",
+      "name": "Crystal Scroll: Enchant Armor (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/732-crystal-scroll-enchant-armor-a-grade",
+      "enchantRank": 44
+    },
+    {
+      "id": "947",
+      "name": "Scroll: Enchant Weapon (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/947-scroll-enchant-weapon-b-grade",
+      "enchantRank": 33
+    },
+    {
+      "id": "948",
+      "name": "Scroll: Enchant Armor (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/948-scroll-enchant-armor-b-grade",
+      "enchantRank": 32
+    },
+    {
+      "id": "949",
+      "name": "Crystal Scroll: Enchant Weapon (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/949-crystal-scroll-enchant-weapon-b-grade",
+      "enchantRank": 35
+    },
+    {
+      "id": "950",
+      "name": "Crystal Scroll: Enchant Armor (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/950-crystal-scroll-enchant-armor-b-grade",
+      "enchantRank": 34
+    },
+    {
+      "id": "951",
+      "name": "Scroll: Enchant Weapon (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/951-scroll-enchant-weapon-c-grade",
+      "enchantRank": 23
+    },
+    {
+      "id": "952",
+      "name": "Scroll: Enchant Armor (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/952-scroll-enchant-armor-c-grade",
+      "enchantRank": 22
+    },
+    {
+      "id": "953",
+      "name": "Crystal Scroll: Enchant Weapon (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/953-crystal-scroll-enchant-weapon-c-grade",
+      "enchantRank": 25
+    },
+    {
+      "id": "954",
+      "name": "Crystal Scroll: Enchant Armor (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/954-crystal-scroll-enchant-armor-c-grade",
+      "enchantRank": 24
+    },
+    {
+      "id": "955",
+      "name": "Scroll: Enchant Weapon (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/955-scroll-enchant-weapon-d-grade",
+      "enchantRank": 13
+    },
+    {
+      "id": "956",
+      "name": "Scroll: Enchant Armor (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/956-scroll-enchant-armor-d-grade",
+      "enchantRank": 12
+    },
+    {
+      "id": "957",
+      "name": "Crystal Scroll: Enchant Weapon (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/957-crystal-scroll-enchant-weapon-d-grade",
+      "enchantRank": 15
+    },
+    {
+      "id": "958",
+      "name": "Crystal Scroll: Enchant Armor (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/958-crystal-scroll-enchant-armor-d-grade",
+      "enchantRank": 14
+    },
+    {
+      "id": "959",
+      "name": "Scroll: Enchant Weapon (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/959-scroll-enchant-weapon-s-grade",
+      "enchantRank": 53
+    },
+    {
+      "id": "960",
+      "name": "Scroll: Enchant Armor (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/960-scroll-enchant-armor-s-grade",
+      "enchantRank": 52
+    },
+    {
+      "id": "961",
+      "name": "Crystal Scroll: Enchant Weapon (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/961-crystal-scroll-enchant-weapon-s-grade",
+      "enchantRank": 55
+    },
+    {
+      "id": "962",
+      "name": "Crystal Scroll: Enchant Armor (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/962-crystal-scroll-enchant-armor-s-grade",
+      "enchantRank": 54
+    },
+    {
+      "id": "1458",
+      "name": "Crystal (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1458-crystal-d-grade"
+    },
+    {
+      "id": "1459",
+      "name": "Crystal (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1459-crystal-c-grade"
+    },
+    {
+      "id": "1460",
+      "name": "Crystal (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1460-crystal-b-grade"
+    },
+    {
+      "id": "1461",
+      "name": "Crystal (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1461-crystal-a-grade"
+    },
+    {
+      "id": "1462",
+      "name": "Crystal (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1462-crystal-s-grade"
+    },
+    {
+      "id": "1864",
+      "name": "Stem",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1864-stem",
+      "npcSell": 50
+    },
+    {
+      "id": "1865",
+      "name": "Varnish",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1865-varnish",
+      "npcSell": 100
+    },
+    {
+      "id": "1866",
+      "name": "Suede",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1866-suede",
+      "npcSell": 150
+    },
+    {
+      "id": "1867",
+      "name": "Animal Skin",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1867-animal-skin",
+      "npcSell": 75
+    },
+    {
+      "id": "1868",
+      "name": "Thread",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1868-thread",
+      "npcSell": 50
+    },
+    {
+      "id": "1869",
+      "name": "Iron Ore",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1869-iron-ore",
+      "npcSell": 100
+    },
+    {
+      "id": "1870",
+      "name": "Coal",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1870-coal",
+      "npcSell": 100
+    },
+    {
+      "id": "1871",
+      "name": "Charcoal",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1871-charcoal",
+      "npcSell": 100
+    },
+    {
+      "id": "1872",
+      "name": "Animal Bone",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1872-animal-bone",
+      "npcSell": 75
+    },
+    {
+      "id": "1873",
+      "name": "Silver Nugget",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1873-silver-nugget",
+      "npcSell": 250
+    },
+    {
+      "id": "1874",
+      "name": "Oriharukon Ore",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1874-oriharukon-ore",
+      "npcSell": 1500
+    },
+    {
+      "id": "1875",
+      "name": "Stone of Purity",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1875-stone-of-purity",
+      "npcSell": 1500
+    },
+    {
+      "id": "1876",
+      "name": "Mithril Ore",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1876-mithril-ore",
+      "npcSell": 500
+    },
+    {
+      "id": "1877",
+      "name": "Adamantite Nugget",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1877-adamantite-nugget",
+      "npcSell": 2500
+    },
+    {
+      "id": "1878",
+      "name": "Braided Hemp",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1878-braided-hemp",
+      "npcSell": 250
+    },
+    {
+      "id": "1879",
+      "name": "Cokes",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1879-cokes",
+      "npcSell": 600
+    },
+    {
+      "id": "1880",
+      "name": "Steel",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1880-steel",
+      "npcSell": 1000
+    },
+    {
+      "id": "1881",
+      "name": "Coarse Bone Powder",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1881-coarse-bone-powder",
+      "npcSell": 750
+    },
+    {
+      "id": "1882",
+      "name": "Leather",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1882-leather",
+      "npcSell": 450
+    },
+    {
+      "id": "1883",
+      "name": "Steel Mold",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1883-steel-mold",
+      "npcSell": 2250
+    },
+    {
+      "id": "1884",
+      "name": "Cord",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1884-cord",
+      "npcSell": 163
+    },
+    {
+      "id": "1885",
+      "name": "High-Grade Suede",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1885-high-grade-suede",
+      "npcSell": 1200
+    },
+    {
+      "id": "1886",
+      "name": "Silver Mold",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1886-silver-mold",
+      "npcSell": 6750
+    },
+    {
+      "id": "1887",
+      "name": "Varnish of Purity",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1887-varnish-of-purity",
+      "npcSell": 4050
+    },
+    {
+      "id": "1888",
+      "name": "Synthetic Cokes",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1888-synthetic-cokes",
+      "npcSell": 3300
+    },
+    {
+      "id": "1889",
+      "name": "Compound Braid",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1889-compound-braid",
+      "npcSell": 1500
+    },
+    {
+      "id": "1890",
+      "name": "Mithril Alloy",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1890-mithril-alloy",
+      "npcSell": 6550
+    },
+    {
+      "id": "1891",
+      "name": "Artisan's Frame",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1891-artisans-frame",
+      "npcSell": 47500
+    },
+    {
+      "id": "1892",
+      "name": "Blacksmith's Frame",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1892-blacksmiths-frame",
+      "npcSell": 32000
+    },
+    {
+      "id": "1893",
+      "name": "Oriharukon",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1893-oriharukon",
+      "npcSell": 12300
+    },
+    {
+      "id": "1894",
+      "name": "Crafted Leather",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1894-crafted-leather",
+      "npcSell": 2850
+    },
+    {
+      "id": "1895",
+      "name": "Metallic Fiber",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1895-metallic-fiber",
+      "npcSell": 350
+    },
+    {
+      "id": "2130",
+      "name": "Gemstone D",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2130-gemstone-d"
+    },
+    {
+      "id": "2131",
+      "name": "Gemstone C",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2131-gemstone-c"
+    },
+    {
+      "id": "2132",
+      "name": "Gemstone B",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2132-gemstone-b"
+    },
+    {
+      "id": "2133",
+      "name": "Gemstone A",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2133-gemstone-a"
+    },
+    {
+      "id": "2134",
+      "name": "Gemstone S",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2134-gemstone-s"
+    },
+    {
+      "id": "4037",
+      "name": "Master Coin",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4037-master-coin"
+    },
+    {
+      "id": "4039",
+      "name": "Mold Glue",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4039-mold-glue",
+      "npcSell": 3000
+    },
+    {
+      "id": "4040",
+      "name": "Mold Lubricant",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4040-mold-lubricant",
+      "npcSell": 5000
+    },
+    {
+      "id": "4041",
+      "name": "Mold Hardener",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4041-mold-hardener",
+      "npcSell": 11500
+    },
+    {
+      "id": "5549",
+      "name": "Metallic Thread",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5549-metallic-thread",
+      "npcSell": 1000
+    },
+    {
+      "id": "6569",
+      "name": "Blessed Scroll: Enchant Weapon (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6569-blessed-scroll-enchant-weapon-a-grade",
+      "enchantRank": 47
+    },
+    {
+      "id": "6570",
+      "name": "Blessed Scroll: Enchant Armor (A-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6570-blessed-scroll-enchant-armor-a-grade",
+      "enchantRank": 46
+    },
+    {
+      "id": "6571",
+      "name": "Blessed Scroll: Enchant Weapon (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6571-blessed-scroll-enchant-weapon-b-grade",
+      "enchantRank": 37
+    },
+    {
+      "id": "6572",
+      "name": "Blessed Scroll: Enchant Armor (B-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6572-blessed-scroll-enchant-armor-b-grade",
+      "enchantRank": 36
+    },
+    {
+      "id": "6573",
+      "name": "Blessed Scroll: Enchant Weapon (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6573-blessed-scroll-enchant-weapon-c-grade",
+      "enchantRank": 27
+    },
+    {
+      "id": "6574",
+      "name": "Blessed Scroll: Enchant Armor (C-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6574-blessed-scroll-enchant-armor-c-grade",
+      "enchantRank": 26
+    },
+    {
+      "id": "6575",
+      "name": "Blessed Scroll: Enchant Weapon (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6575-blessed-scroll-enchant-weapon-d-grade",
+      "enchantRank": 17
+    },
+    {
+      "id": "6576",
+      "name": "Blessed Scroll: Enchant Armor (D-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6576-blessed-scroll-enchant-armor-d-grade",
+      "enchantRank": 16
+    },
+    {
+      "id": "6577",
+      "name": "Blessed Scroll: Enchant Weapon (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6577-blessed-scroll-enchant-weapon-s-grade",
+      "enchantRank": 57
+    },
+    {
+      "id": "6578",
+      "name": "Blessed Scroll: Enchant Armor (S-Grade)",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6578-blessed-scroll-enchant-armor-s-grade",
+      "enchantRank": 56
+    }
+  ]
+}

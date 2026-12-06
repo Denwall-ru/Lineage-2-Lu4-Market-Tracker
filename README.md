@@ -6,6 +6,8 @@ Is it cheaper to buy an item on the market or craft it yourself? What do you nee
 
 **LU4 Market Tracker** is a trading and crafting companion. It was built specifically for LU4, but it can also be used on other Lineage 2 servers.
 
+![LU4 Market Tracker demo showing the language switch, shared prices between Trading and Crafting, and live updates to the recipe tree and batch costs](docs/demo/market-tracker.gif)
+
 ## Contents
 
 - [Quick start](#quick-start)
@@ -17,6 +19,7 @@ Is it cheaper to buy an item on the market or craft it yourself? What do you nee
 - [Compatibility](#compatibility)
 - [Local data](#local-data)
 - [Building from source](#building-from-source)
+- [Support the author](#support-the-author)
 - [Useful links](#useful-links)
 
 ## Quick start
@@ -87,6 +90,8 @@ To carry your prices over to another build, close the tracker and copy `prices.j
 - Trading and the main window are in [Tracker.cs](Tracker.cs). The crafting calculations and interface are in [Crafting.cs](Crafting.cs), and the translations are in [Ui.cs](Ui.cs).
 - Run `start.bat --self-test` to execute the built-in checks in [SelfTest.cs](SelfTest.cs).
 - [build_resources.py](build_resources.py) builds the resource catalog from a wiki export. [import_crafting.cjs](import_crafting.cjs) updates the recipe catalog.
+
+## Support the author
 
 ## Useful links
 

@@ -1,0 +1,543 @@
+{
+  "items": [
+    {
+      "id": "729",
+      "icon": "etc_scroll_of_enchant_weapon_i04.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i04.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/729-scroll-enchant-weapon-a-grade"
+    },
+    {
+      "id": "730",
+      "icon": "etc_scroll_of_enchant_armor_i04.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i04.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/730-scroll-enchant-armor-a-grade"
+    },
+    {
+      "id": "731",
+      "icon": "etc_scroll_of_enchant_weapon_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/731-crystal-scroll-enchant-weapon-a-grade"
+    },
+    {
+      "id": "732",
+      "icon": "etc_scroll_of_enchant_armor_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/732-crystal-scroll-enchant-armor-a-grade"
+    },
+    {
+      "id": "947",
+      "icon": "etc_scroll_of_enchant_weapon_i03.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i03.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/947-scroll-enchant-weapon-b-grade"
+    },
+    {
+      "id": "948",
+      "icon": "etc_scroll_of_enchant_armor_i03.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i03.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/948-scroll-enchant-armor-b-grade"
+    },
+    {
+      "id": "949",
+      "icon": "etc_scroll_of_enchant_weapon_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/949-crystal-scroll-enchant-weapon-b-grade"
+    },
+    {
+      "id": "950",
+      "icon": "etc_scroll_of_enchant_armor_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/950-crystal-scroll-enchant-armor-b-grade"
+    },
+    {
+      "id": "951",
+      "icon": "etc_scroll_of_enchant_weapon_i02.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i02.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/951-scroll-enchant-weapon-c-grade"
+    },
+    {
+      "id": "952",
+      "icon": "etc_scroll_of_enchant_armor_i02.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i02.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/952-scroll-enchant-armor-c-grade"
+    },
+    {
+      "id": "953",
+      "icon": "etc_scroll_of_enchant_weapon_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/953-crystal-scroll-enchant-weapon-c-grade"
+    },
+    {
+      "id": "954",
+      "icon": "etc_scroll_of_enchant_armor_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/954-crystal-scroll-enchant-armor-c-grade"
+    },
+    {
+      "id": "955",
+      "icon": "etc_scroll_of_enchant_weapon_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/955-scroll-enchant-weapon-d-grade"
+    },
+    {
+      "id": "956",
+      "icon": "etc_scroll_of_enchant_armor_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/956-scroll-enchant-armor-d-grade"
+    },
+    {
+      "id": "957",
+      "icon": "etc_scroll_of_enchant_weapon_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/957-crystal-scroll-enchant-weapon-d-grade"
+    },
+    {
+      "id": "958",
+      "icon": "etc_scroll_of_enchant_armor_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/958-crystal-scroll-enchant-armor-d-grade"
+    },
+    {
+      "id": "959",
+      "icon": "etc_scroll_of_enchant_weapon_i05.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i05.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/959-scroll-enchant-weapon-s-grade"
+    },
+    {
+      "id": "960",
+      "icon": "etc_scroll_of_enchant_armor_i05.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i05.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/960-scroll-enchant-armor-s-grade"
+    },
+    {
+      "id": "961",
+      "icon": "etc_scroll_of_enchant_weapon_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_weapon_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/961-crystal-scroll-enchant-weapon-s-grade"
+    },
+    {
+      "id": "962",
+      "icon": "etc_scroll_of_enchant_armor_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_scroll_of_enchant_armor_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/962-crystal-scroll-enchant-armor-s-grade"
+    },
+    {
+      "id": "1458",
+      "icon": "etc_crystal_blue_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_blue_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1458-crystal-d-grade"
+    },
+    {
+      "id": "1459",
+      "icon": "etc_crystal_green_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_green_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1459-crystal-c-grade"
+    },
+    {
+      "id": "1460",
+      "icon": "etc_crystal_red_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_red_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1460-crystal-b-grade"
+    },
+    {
+      "id": "1461",
+      "icon": "etc_crystal_silver_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_silver_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1461-crystal-a-grade"
+    },
+    {
+      "id": "1462",
+      "icon": "etc_crystal_gold_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_gold_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1462-crystal-s-grade"
+    },
+    {
+      "id": "1864",
+      "icon": "etc_branch_gold_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_branch_gold_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1864-stem"
+    },
+    {
+      "id": "1865",
+      "icon": "etc_ancient_treasure_sack_i00.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_ancient_treasure_sack_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1865-varnish"
+    },
+    {
+      "id": "1866",
+      "icon": "etc_suede_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_suede_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1866-suede"
+    },
+    {
+      "id": "1867",
+      "icon": "etc_leather_brown_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_leather_brown_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1867-animal-skin"
+    },
+    {
+      "id": "1868",
+      "icon": "etc_skein_white_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_skein_white_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1868-thread"
+    },
+    {
+      "id": "1869",
+      "icon": "etc_lump_gray_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_lump_gray_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1869-iron-ore"
+    },
+    {
+      "id": "1870",
+      "icon": "etc_coal_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_coal_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1870-coal"
+    },
+    {
+      "id": "1871",
+      "icon": "etc_charcoal_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_charcoal_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1871-charcoal"
+    },
+    {
+      "id": "1872",
+      "icon": "etc_piece_bone_white_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_piece_bone_white_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1872-animal-bone"
+    },
+    {
+      "id": "1873",
+      "icon": "etc_silver_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_silver_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1873-silver-nugget"
+    },
+    {
+      "id": "1874",
+      "icon": "etc_oriharukon_ore_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_oriharukon_ore_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1874-oriharukon-ore"
+    },
+    {
+      "id": "1875",
+      "icon": "etc_crystal_ball_violet_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_ball_violet_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1875-stone-of-purity"
+    },
+    {
+      "id": "1876",
+      "icon": "etc_mithril_ore_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_mithril_ore_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1876-mithril-ore"
+    },
+    {
+      "id": "1877",
+      "icon": "etc_adamantite_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_adamantite_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1877-adamantite-nugget"
+    },
+    {
+      "id": "1878",
+      "icon": "etc_braided_hemp_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_braided_hemp_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1878-braided-hemp"
+    },
+    {
+      "id": "1879",
+      "icon": "etc_oil_pot_black_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_oil_pot_black_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1879-cokes"
+    },
+    {
+      "id": "1880",
+      "icon": "etc_lump_black_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_lump_black_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1880-steel"
+    },
+    {
+      "id": "1881",
+      "icon": "etc_powder_white_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_powder_white_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1881-coarse-bone-powder"
+    },
+    {
+      "id": "1882",
+      "icon": "etc_leather_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_leather_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1882-leather"
+    },
+    {
+      "id": "1883",
+      "icon": "etc_mold_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_mold_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1883-steel-mold"
+    },
+    {
+      "id": "1884",
+      "icon": "etc_skein_gray_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_skein_gray_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1884-cord"
+    },
+    {
+      "id": "1885",
+      "icon": "etc_pouch_yellow_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_pouch_yellow_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1885-high-grade-suede"
+    },
+    {
+      "id": "1886",
+      "icon": "etc_silver_mold_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_silver_mold_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1886-silver-mold"
+    },
+    {
+      "id": "1887",
+      "icon": "etc_potion_clear_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_potion_clear_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1887-varnish-of-purity"
+    },
+    {
+      "id": "1888",
+      "icon": "etc_synthetic_cokes_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_synthetic_cokes_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1888-synthetic-cokes"
+    },
+    {
+      "id": "1889",
+      "icon": "etc_compound_braid_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_compound_braid_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1889-compound-braid"
+    },
+    {
+      "id": "1890",
+      "icon": "etc_lump_white_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_lump_white_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1890-mithril-alloy"
+    },
+    {
+      "id": "1891",
+      "icon": "etc_artisans_frame_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_artisans_frame_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1891-artisans-frame"
+    },
+    {
+      "id": "1892",
+      "icon": "etc_blacksmiths_frame_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_blacksmiths_frame_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1892-blacksmiths-frame"
+    },
+    {
+      "id": "1893",
+      "icon": "etc_oriharukon_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_oriharukon_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1893-oriharukon"
+    },
+    {
+      "id": "1894",
+      "icon": "etc_crafted_leather_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crafted_leather_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1894-crafted-leather"
+    },
+    {
+      "id": "1895",
+      "icon": "etc_metallic_fiber_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_metallic_fiber_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/1895-metallic-fiber"
+    },
+    {
+      "id": "2130",
+      "icon": "etc_crystal_ball_silver_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_ball_silver_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2130-gemstone-d"
+    },
+    {
+      "id": "2131",
+      "icon": "etc_crystal_ball_green_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_crystal_ball_green_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2131-gemstone-c"
+    },
+    {
+      "id": "2132",
+      "icon": "etc_bead_green_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_bead_green_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2132-gemstone-b"
+    },
+    {
+      "id": "2133",
+      "icon": "etc_bead_red_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_bead_red_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2133-gemstone-a"
+    },
+    {
+      "id": "2134",
+      "icon": "etc_bead_silver_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_bead_silver_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/2134-gemstone-s"
+    },
+    {
+      "id": "4037",
+      "icon": "etc_11th_token.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_11th_token.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4037-master-coin"
+    },
+    {
+      "id": "4039",
+      "icon": "etc_reagent_red_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_reagent_red_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4039-mold-glue"
+    },
+    {
+      "id": "4040",
+      "icon": "etc_reagent_gold_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_reagent_gold_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4040-mold-lubricant"
+    },
+    {
+      "id": "4041",
+      "icon": "etc_reagent_blue_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_reagent_blue_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/4041-mold-hardener"
+    },
+    {
+      "id": "5549",
+      "icon": "etc_skein_gray_i00.png",
+      "mapping": "wiki",
+      "image": "https://mw2.wiki/i64/etc_skein_gray_i00.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/5549-metallic-thread"
+    },
+    {
+      "id": "6569",
+      "icon": "etc_blessed_scrl_of_ench_wp_a_i04.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_wp_a_i04.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6569-blessed-scroll-enchant-weapon-a-grade"
+    },
+    {
+      "id": "6570",
+      "icon": "etc_blessed_scrl_of_ench_am_a_i04.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_am_a_i04.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6570-blessed-scroll-enchant-armor-a-grade"
+    },
+    {
+      "id": "6571",
+      "icon": "etc_blessed_scrl_of_ench_wp_b_i03.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_wp_b_i03.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6571-blessed-scroll-enchant-weapon-b-grade"
+    },
+    {
+      "id": "6572",
+      "icon": "etc_blessed_scrl_of_ench_am_b_i03.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_am_b_i03.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6572-blessed-scroll-enchant-armor-b-grade"
+    },
+    {
+      "id": "6573",
+      "icon": "etc_blessed_scrl_of_ench_wp_c_i02.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_wp_c_i02.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6573-blessed-scroll-enchant-weapon-c-grade"
+    },
+    {
+      "id": "6574",
+      "icon": "etc_blessed_scrl_of_ench_am_c_i02.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_am_c_i02.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6574-blessed-scroll-enchant-armor-c-grade"
+    },
+    {
+      "id": "6575",
+      "icon": "etc_blessed_scrl_of_ench_wp_d_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_wp_d_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6575-blessed-scroll-enchant-weapon-d-grade"
+    },
+    {
+      "id": "6576",
+      "icon": "etc_blessed_scrl_of_ench_am_d_i01.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_am_d_i01.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6576-blessed-scroll-enchant-armor-d-grade"
+    },
+    {
+      "id": "6577",
+      "icon": "etc_blessed_scrl_of_ench_wp_s_i05.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_wp_s_i05.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6577-blessed-scroll-enchant-weapon-s-grade"
+    },
+    {
+      "id": "6578",
+      "icon": "etc_blessed_scrl_of_ench_am_s_i05.png",
+      "mapping": "wiki-image",
+      "image": "https://mw2.wiki/i64/etc_blessed_scrl_of_ench_am_s_i05.png",
+      "wiki": "https://mw2.wiki/lu4-gamma/item/6578-blessed-scroll-enchant-armor-s-grade"
+    }
+  ]
+}
