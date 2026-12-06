@@ -24,7 +24,7 @@ Is it cheaper to buy an item on the market or craft it yourself? What do you nee
 
 ## Quick start
 
-1. Download the latest release from this page. The download link will appear when the first release is published.
+1. Download the latest release from this page. [Download link release v1.0.0.](https://github.com/Denwall-ru/Lineage-2-Lu4-Market-Tracker/releases/tag/v1.0.0)
 2. Extract the entire archive and open `LU4MarketTracker.exe`.
 3. On Windows 10 and 11, you're ready to go.
 
